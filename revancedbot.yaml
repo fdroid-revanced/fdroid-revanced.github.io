@@ -7,11 +7,15 @@ repo_description: >
   Unofficial F-Droid simple-binary repository of ReVanced-patched
   applications, built by revancedbot on GitHub Actions.
 
+# Aptoide's JSON API first (no browser, less rate-limited); apkpure/apkmirror
+# remain fallbacks, with browser upgrades driven by REVANCEDBOT_CDP_URL in CI.
 downloaders:
+  - aptoide
   - apkpure
   - apkmirror
 
 browser:
+  # CI sets REVANCEDBOT_CDP_URL=ws://localhost:3000 (Browserless service).
   cdp_url: ""
 
 log_level: info
