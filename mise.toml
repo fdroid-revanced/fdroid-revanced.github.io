@@ -3,6 +3,12 @@
 # tip that still had a go.mod replace, which go run rejects.
 # Do not put `--` after go run pkg@ver — it drops program args (cobra prints help).
 
+# Install pipx: tools with uv (uv tool install) instead of pipx. The pipx
+# venv was missing fdroidserver in CI (ModuleNotFoundError), and uv is already
+# a managed tool here.
+[settings.pipx]
+uvx = true
+
 [tools]
 java = "temurin-21.0.7+6.0.LTS"
 go = "1.25.6"
