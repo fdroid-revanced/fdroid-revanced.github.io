@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <fdroid>
-	<repo icon="icon.png" name="ReVanced F-Droid" pubkey="308203843082026ca0030201020209008ff6b12b8bb8dec1300d06092a864886f70d01010c0500306f310b30090603550406130255533110300e06035504081307556e6b6e6f776e3110300e06035504071307556e6b6e6f776e31143012060355040a130b726576616e636564626f743110300e060355040b1307462d44726f6964311430120603550403130b726576616e636564626f743020170d3236303731393139353930315a180f32303533313230343139353930315a306f310b30090603550406130255533110300e06035504081307556e6b6e6f776e3110300e06035504071307556e6b6e6f776e31143012060355040a130b726576616e636564626f743110300e060355040b1307462d44726f6964311430120603550403130b726576616e636564626f7430820122300d06092a864886f70d01010105000382010f003082010a0282010100d751c3d499c555da6646cf761066fcc62e6e5841b14dbcf13863c830bda61fdb29eaba3c7d4e13932e4776ec38f3b61f658e7324989de9500d51a12dfc16b1750183686ecf2c470902bb89dc458636dfc3242f003aa7aa94198b8c5fd9160974f2146f1a43a1c819b6c77a3223349a7875c37804ce85a18000f49542f9aa7da1b2f7519182e8abae5a7b813a79ea0c9526d116e38d088ae533e0998ddd3fc5fcc673d6a855a62220c3d2f411a413f6560e902009b264ed631f130c9575b4e5fff8884e598cd2a02ab808efec9a62dc103fcc63f5b8e92ef1697e8654b4f8f3065936e1ffd4822271d83398ad957061e2349dc0c856f361708dc06b2656eb58970203010001a321301f301d0603551d0e041604143e7dcf8a11387332fc45f05389fbf70649df821d300d06092a864886f70d01010c050003820101002107522f45f6163562fbe8e1cea447942928bbb35c8881dce239f27b47592a6292e8f4ab45bd05b9ad002df5345cd69c781916e3c5c9b62439118e9f233c47061af8cf5835aa7747315ddc04998adabd331e813a2a31b495ba0e3c0b94d1dae306423e57f1390c9a09c2a1c2fad186b00127259fddbfc1c3dcf1176da37408f59001dabc9f26e5c6320346bf9e6e6644a80d0880187afe88880a7ab7d67909493ec99c4e3f0eda8a4d0b023f0165037965e14a4411a69a7eab977ca00eff97d812456fa2cff5a6f6308e80298b0f321c2518078c498f6e699accf13255d0815ef71db57e1c6f67e26c087c3bd77ffa8daefb5a162811ef569192d446be958e4c" timestamp="1794851786" url="https://fdroid-revanced.github.io/repo" version="20002">
+	<repo icon="icon.png" name="ReVanced F-Droid" pubkey="308203843082026ca0030201020209008ff6b12b8bb8dec1300d06092a864886f70d01010c0500306f310b30090603550406130255533110300e06035504081307556e6b6e6f776e3110300e06035504071307556e6b6e6f776e31143012060355040a130b726576616e636564626f743110300e060355040b1307462d44726f6964311430120603550403130b726576616e636564626f743020170d3236303731393139353930315a180f32303533313230343139353930315a306f310b30090603550406130255533110300e06035504081307556e6b6e6f776e3110300e06035504071307556e6b6e6f776e31143012060355040a130b726576616e636564626f743110300e060355040b1307462d44726f6964311430120603550403130b726576616e636564626f7430820122300d06092a864886f70d01010105000382010f003082010a0282010100d751c3d499c555da6646cf761066fcc62e6e5841b14dbcf13863c830bda61fdb29eaba3c7d4e13932e4776ec38f3b61f658e7324989de9500d51a12dfc16b1750183686ecf2c470902bb89dc458636dfc3242f003aa7aa94198b8c5fd9160974f2146f1a43a1c819b6c77a3223349a7875c37804ce85a18000f49542f9aa7da1b2f7519182e8abae5a7b813a79ea0c9526d116e38d088ae533e0998ddd3fc5fcc673d6a855a62220c3d2f411a413f6560e902009b264ed631f130c9575b4e5fff8884e598cd2a02ab808efec9a62dc103fcc63f5b8e92ef1697e8654b4f8f3065936e1ffd4822271d83398ad957061e2349dc0c856f361708dc06b2656eb58970203010001a321301f301d0603551d0e041604143e7dcf8a11387332fc45f05389fbf70649df821d300d06092a864886f70d01010c050003820101002107522f45f6163562fbe8e1cea447942928bbb35c8881dce239f27b47592a6292e8f4ab45bd05b9ad002df5345cd69c781916e3c5c9b62439118e9f233c47061af8cf5835aa7747315ddc04998adabd331e813a2a31b495ba0e3c0b94d1dae306423e57f1390c9a09c2a1c2fad186b00127259fddbfc1c3dcf1176da37408f59001dabc9f26e5c6320346bf9e6e6644a80d0880187afe88880a7ab7d67909493ec99c4e3f0eda8a4d0b023f0165037965e14a4411a69a7eab977ca00eff97d812456fa2cff5a6f6308e80298b0f321c2518078c498f6e699accf13255d0815ef71db57e1c6f67e26c087c3bd77ffa8daefb5a162811ef569192d446be958e4c" timestamp="1797954080" url="https://fdroid-revanced.github.io/repo" version="20002">
 		<description>Unofficial F-Droid simple-binary repository of ReVanced-patched applications, built by revancedbot on GitHub Actions.</description>
 	</repo>
 	<application id="com.adobe.photoshopmix.revanced">
@@ -105,8 +105,8 @@ Patches applied:
 			<version>3.3.6</version>
 			<versioncode>220489</versioncode>
 			<apkname>com.bandcamp.android_3.3.6_revanced.apk</apkname>
-			<hash type="sha256">1ac2894109064efc6f44d7fb2802c13f2b3d10a34866138021739d33ac228c1b</hash>
-			<size>15081933</size>
+			<hash type="sha256">545dc57aa489b95e3161244192dd5144033ff68e649b551d4997135e9e43050c</hash>
+			<size>15069645</size>
 			<sdkver>24</sdkver>
 			<targetSdkVersion>36</targetSdkVersion>
 			<added>2026-07-19</added>
@@ -119,16 +119,14 @@ Patches applied:
 	<application id="com.rubenmayayo.reddit.revanced">
 		<id>com.rubenmayayo.reddit.revanced</id>
 		<added>2026-07-19</added>
-		<lastupdated>2026-07-19</lastupdated>
+		<lastupdated>2026-12-22</lastupdated>
 		<name>Boost</name>
 		<summary></summary>
 		<icon>com.rubenmayayo.reddit.revanced.210011212.png</icon>
 		<desc>ReVanced-patched build of com.rubenmayayo.reddit.
 
 Patches applied:
-- INFO: &quot;Disable ads&quot; succeeded
 - INFO: &quot;Fix /s/ links&quot; succeeded
-- INFO: &quot;Fix Redgifs API&quot; succeeded
 - INFO: &quot;Fix missing audio in video downloads&quot; succeeded
 - INFO: &quot;Change package name&quot; succeeded
 </desc>
@@ -155,6 +153,55 @@ Patches applied:
 			<uses-permission maxSdkVersion="29" name="android.permission.READ_EXTERNAL_STORAGE"/>
 			<uses-permission maxSdkVersion="29" name="android.permission.WRITE_EXTERNAL_STORAGE"/>
 			<nativecode>arm64-v8a,armeabi,armeabi-v7a,mips,mips64,x86,x86_64</nativecode>
+		</package>
+		<package>
+			<version>1.12.1</version>
+			<versioncode>210011201</versioncode>
+			<apkname>com.rubenmayayo.reddit_1.12.1_revanced.apk</apkname>
+			<hash type="sha256">c41d303f347f50a158a281c81543a09b675804ca318c1a246d43fc06bb194dfd</hash>
+			<size>16130093</size>
+			<sdkver>21</sdkver>
+			<targetSdkVersion>29</targetSdkVersion>
+			<added>2026-12-22</added>
+			<sig>5837ab34622f0917305f6d32bc00ab0a</sig>
+			<permissions>ACCESS_NETWORK_STATE,ACCESS_WIFI_STATE,FOREGROUND_SERVICE,INTERNET,READ_EXTERNAL_STORAGE,RECEIVE_BOOT_COMPLETED,WAKE_LOCK,WRITE_EXTERNAL_STORAGE,com.android.launcher.permission.INSTALL_SHORTCUT,com.android.vending.BILLING,com.google.android.c2dm.permission.RECEIVE,com.google.android.finsky.permission.BIND_GET_INSTALL_REFERRER_SERVICE</permissions>
+			<nativecode>arm64-v8a,armeabi,armeabi-v7a,mips,mips64,x86,x86_64</nativecode>
+		</package>
+	</application>
+	<application id="com.ebay.kleinanzeigen.revanced">
+		<id>com.ebay.kleinanzeigen.revanced</id>
+		<added>2026-12-22</added>
+		<lastupdated>2026-12-22</lastupdated>
+		<name>eBay Kleinanzeigen</name>
+		<summary></summary>
+		<icon>com.ebay.kleinanzeigen.revanced.16700.png</icon>
+		<desc>ReVanced-patched build of com.ebay.kleinanzeigen.
+
+Patches applied:
+- INFO: &quot;Hide ads&quot; succeeded
+- INFO: &quot;Change package name&quot; succeeded
+</desc>
+		<license>Unknown</license>
+		<categories>Multimedia</categories>
+		<category>Multimedia</category>
+		<web></web>
+		<source></source>
+		<tracker></tracker>
+		<author>ReVanced (patched)</author>
+		<marketversion></marketversion>
+		<marketvercode>16700</marketvercode>
+		<package>
+			<version>11.7.0</version>
+			<versioncode>16700</versioncode>
+			<apkname>com.ebay.kleinanzeigen_11.7.0_revanced.apk</apkname>
+			<hash type="sha256">f939bf7ebaa1fcf84b0bf308491ad4b25b15a8562b3d0311bd655166555e3b41</hash>
+			<size>33091713</size>
+			<sdkver>19</sdkver>
+			<targetSdkVersion>29</targetSdkVersion>
+			<added>2026-12-22</added>
+			<sig>5837ab34622f0917305f6d32bc00ab0a</sig>
+			<permissions>ACCESS_COARSE_LOCATION,ACCESS_FINE_LOCATION,ACCESS_NETWORK_STATE,CAMERA,FLASHLIGHT,INTERNET,READ_APP_BADGE,READ_EXTERNAL_STORAGE,WAKE_LOCK,WRITE_EXTERNAL_STORAGE,com.anddoes.launcher.permission.UPDATE_COUNT,com.ebay.kleinanzeigen.permission.MAPS_RECEIVE,com.google.android.c2dm.permission.RECEIVE,com.google.android.finsky.permission.BIND_GET_INSTALL_REFERRER_SERVICE,com.google.android.providers.gsf.permission.READ_GSERVICES,com.htc.launcher.permission.READ_SETTINGS,com.htc.launcher.permission.UPDATE_SHORTCUT,com.huawei.android.launcher.permission.CHANGE_BADGE,com.huawei.android.launcher.permission.READ_SETTINGS,com.huawei.android.launcher.permission.WRITE_SETTINGS,com.majeur.launcher.permission.UPDATE_BADGE,com.oppo.launcher.permission.READ_SETTINGS,com.oppo.launcher.permission.WRITE_SETTINGS,com.sec.android.provider.badge.permission.READ,com.sec.android.provider.badge.permission.WRITE,com.sonyericsson.home.permission.BROADCAST_BADGE,com.sonymobile.home.permission.PROVIDER_INSERT_BADGE,me.everything.badger.permission.BADGE_COUNT_READ,me.everything.badger.permission.BADGE_COUNT_WRITE</permissions>
+			<nativecode>arm64-v8a,armeabi-v7a,x86,x86_64</nativecode>
 		</package>
 	</application>
 	<application id="at.gv.bmf.bmf2go.revanced">
@@ -193,6 +240,81 @@ Patches applied:
 			<nativecode>arm64-v8a,armeabi-v7a,x86,x86_64</nativecode>
 		</package>
 	</application>
+	<application id="com.mobilefootie.wc2010.revanced">
+		<id>com.mobilefootie.wc2010.revanced</id>
+		<added>2026-12-22</added>
+		<lastupdated>2026-12-22</lastupdated>
+		<name>FotMob</name>
+		<summary></summary>
+		<icon>com.mobilefootie.wc2010.revanced.10198.png</icon>
+		<desc>ReVanced-patched build of com.mobilefootie.wc2010.
+
+Patches applied:
+- INFO: &quot;Change package name&quot; succeeded
+</desc>
+		<license>Unknown</license>
+		<categories>Multimedia</categories>
+		<category>Multimedia</category>
+		<web></web>
+		<source></source>
+		<tracker></tracker>
+		<author>ReVanced (patched)</author>
+		<marketversion></marketversion>
+		<marketvercode>10198</marketvercode>
+		<package>
+			<version>153.10198.20221007</version>
+			<versioncode>10198</versioncode>
+			<apkname>com.mobilefootie.wc2010_153.10198.20221007_revanced.apk</apkname>
+			<hash type="sha256">71470194e8f17fbd6f1cfe6e1361282cfbfddbb62043d65b25de8ae611c3d835</hash>
+			<size>21929981</size>
+			<sdkver>21</sdkver>
+			<targetSdkVersion>33</targetSdkVersion>
+			<added>2026-12-22</added>
+			<sig>5837ab34622f0917305f6d32bc00ab0a</sig>
+			<permissions>ACCESS_NETWORK_STATE,ACCESS_WIFI_STATE,FOREGROUND_SERVICE,INTERNET,POST_NOTIFICATIONS,READ_EXTERNAL_STORAGE,RECEIVE_BOOT_COMPLETED,VIBRATE,WAKE_LOCK,WRITE_EXTERNAL_STORAGE,com.android.vending.BILLING,com.google.android.c2dm.permission.RECEIVE,com.google.android.finsky.permission.BIND_GET_INSTALL_REFERRER_SERVICE,com.google.android.gms.permission.AD_ID</permissions>
+			<uses-permission maxSdkVersion="22" name="android.permission.READ_EXTERNAL_STORAGE"/>
+			<uses-permission maxSdkVersion="18" name="android.permission.WRITE_EXTERNAL_STORAGE"/>
+		</package>
+	</application>
+	<application id="de.gmx.mobile.android.mail.revanced">
+		<id>de.gmx.mobile.android.mail.revanced</id>
+		<added>2026-12-22</added>
+		<lastupdated>2026-12-22</lastupdated>
+		<name>GMX Mail</name>
+		<summary></summary>
+		<icon>de.gmx.mobile.android.mail.revanced.405217.png</icon>
+		<desc>ReVanced-patched build of de.gmx.mobile.android.mail.
+
+Patches applied:
+- INFO: &quot;Force enable FreePhone&quot; succeeded
+- INFO: &quot;Hide Premium upgrade button&quot; succeeded
+- INFO: &quot;Hide ads&quot; succeeded
+- INFO: &quot;Change package name&quot; succeeded
+</desc>
+		<license>Unknown</license>
+		<categories>Multimedia</categories>
+		<category>Multimedia</category>
+		<web></web>
+		<source></source>
+		<tracker></tracker>
+		<author>ReVanced (patched)</author>
+		<marketversion></marketversion>
+		<marketvercode>405217</marketvercode>
+		<package>
+			<version>9.19.0</version>
+			<versioncode>405217</versioncode>
+			<apkname>de.gmx.mobile.android.mail_9.19.0_revanced.apk</apkname>
+			<hash type="sha256">6ff5245c504343c405b0a384afbd82f3b34011d6c851eb70a8b1314cf5164f88</hash>
+			<size>62639136</size>
+			<sdkver>28</sdkver>
+			<targetSdkVersion>36</targetSdkVersion>
+			<added>2026-12-22</added>
+			<sig>5837ab34622f0917305f6d32bc00ab0a</sig>
+			<permissions>ACCESS_MEDIA_LOCATION,ACCESS_NETWORK_STATE,AUTHENTICATE_ACCOUNTS,CAMERA,FOREGROUND_SERVICE,FOREGROUND_SERVICE_DATA_SYNC,GET_ACCOUNTS,INTERNET,MANAGE_ACCOUNTS,POST_NOTIFICATIONS,READ_APP_BADGE,READ_BASIC_PHONE_STATE,READ_CALENDAR,READ_CONTACTS,READ_EXTERNAL_STORAGE,READ_MEDIA_IMAGES,READ_MEDIA_VIDEO,READ_MEDIA_VISUAL_USER_SELECTED,READ_OWNER_DATA,READ_SYNC_SETTINGS,READ_SYNC_STATS,RECEIVE_BOOT_COMPLETED,USE_BIOMETRIC,USE_CREDENTIALS,USE_FINGERPRINT,VIBRATE,WAKE_LOCK,WRITE_CALENDAR,WRITE_CONTACTS,WRITE_EXTERNAL_STORAGE,WRITE_SYNC_SETTINGS,com.anddoes.launcher.permission.UPDATE_COUNT,com.android.vending.BILLING,com.google.android.c2dm.permission.RECEIVE,com.google.android.finsky.permission.BIND_GET_INSTALL_REFERRER_SERVICE,com.google.android.gms.permission.AD_ID,com.htc.launcher.permission.READ_SETTINGS,com.htc.launcher.permission.UPDATE_SHORTCUT,com.huawei.android.launcher.permission.CHANGE_BADGE,com.huawei.android.launcher.permission.READ_SETTINGS,com.huawei.android.launcher.permission.WRITE_SETTINGS,com.majeur.launcher.permission.UPDATE_BADGE,com.oppo.launcher.permission.READ_SETTINGS,com.oppo.launcher.permission.WRITE_SETTINGS,com.sec.android.provider.badge.permission.READ,com.sec.android.provider.badge.permission.WRITE,com.sonyericsson.home.permission.BROADCAST_BADGE,com.sonymobile.home.permission.PROVIDER_INSERT_BADGE,de.gmx.mobile.android.mail.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION,de.gmx.mobile.android.mail.permission.C2D_MESSAGE,me.everything.badger.permission.BADGE_COUNT_READ,me.everything.badger.permission.BADGE_COUNT_WRITE</permissions>
+			<uses-permission maxSdkVersion="22" name="android.permission.USE_CREDENTIALS"/>
+			<nativecode>arm64-v8a</nativecode>
+		</package>
+	</application>
 	<application id="com.myprog.hexedit.revanced">
 		<id>com.myprog.hexedit.revanced</id>
 		<added>2026-11-16</added>
@@ -219,8 +341,8 @@ Patches applied:
 			<version>2.8.5</version>
 			<versioncode>122</versioncode>
 			<apkname>com.myprog.hexedit_2.8.5_revanced.apk</apkname>
-			<hash type="sha256">cf83d1d7f8748152a860220dd2c95bba2452fe930e133cf2faab5c7e6907bd4e</hash>
-			<size>4069413</size>
+			<hash type="sha256">ce61e31346b94b8915bc2006f2b90969127f561282a7b27783e605e5985b55e5</hash>
+			<size>4061221</size>
 			<sdkver>18</sdkver>
 			<targetSdkVersion>29</targetSdkVersion>
 			<added>2026-11-16</added>
@@ -232,7 +354,7 @@ Patches applied:
 	<application id="at.gv.oe.app.revanced">
 		<id>at.gv.oe.app.revanced</id>
 		<added>2026-07-19</added>
-		<lastupdated>2026-08-08</lastupdated>
+		<lastupdated>2026-12-22</lastupdated>
 		<name>ID Austria</name>
 		<summary></summary>
 		<desc>ReVanced-patched build of at.gv.oe.app.
@@ -250,7 +372,21 @@ Patches applied:
 		<tracker></tracker>
 		<author>ReVanced (patched)</author>
 		<marketversion></marketversion>
-		<marketvercode>2026072403</marketvercode>
+		<marketvercode>2026112702</marketvercode>
+		<package>
+			<version>5.7.1</version>
+			<versioncode>2026112702</versioncode>
+			<apkname>at.gv.oe.app_5.7.1_revanced.apk</apkname>
+			<hash type="sha256">443364858a78c64e24ba0b72427d7a643f3341632abca2bea20b7d982a0ad3bf</hash>
+			<size>57165402</size>
+			<sdkver>31</sdkver>
+			<targetSdkVersion>37</targetSdkVersion>
+			<added>2026-12-22</added>
+			<sig>5837ab34622f0917305f6d32bc00ab0a</sig>
+			<permissions>ACCESS_NETWORK_STATE,CAMERA,FLASHLIGHT,FOREGROUND_SERVICE,INTERNET,MANAGE_DEVICE_POLICY_LOCK_CREDENTIALS,POST_NOTIFICATIONS,RECEIVE_BOOT_COMPLETED,REQUEST_PASSWORD_COMPLEXITY,USE_BIOMETRIC,USE_FINGERPRINT,VIBRATE,WAKE_LOCK,at.gv.oe.app.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION,com.google.android.c2dm.permission.RECEIVE</permissions>
+			<nativecode>arm64-v8a,armeabi-v7a,x86,x86_64</nativecode>
+			<features>android.hardware.camera</features>
+		</package>
 		<package>
 			<version>5.6.1</version>
 			<versioncode>2026072403</versioncode>
@@ -404,14 +540,13 @@ Patches applied:
 	<application id="com.nis.app.revanced">
 		<id>com.nis.app.revanced</id>
 		<added>2026-07-19</added>
-		<lastupdated>2026-11-16</lastupdated>
+		<lastupdated>2026-12-22</lastupdated>
 		<name>inshorts</name>
 		<summary></summary>
 		<icon>com.nis.app.revanced.5197713.png</icon>
 		<desc>ReVanced-patched build of com.nis.app.
 
 Patches applied:
-- INFO: &quot;Hide ads&quot; succeeded
 - INFO: &quot;Change package name&quot; succeeded
 </desc>
 		<license>Unknown</license>
@@ -435,6 +570,19 @@ Patches applied:
 			<sig>5837ab34622f0917305f6d32bc00ab0a</sig>
 			<permissions>ACCESS_COARSE_LOCATION,ACCESS_FINE_LOCATION,ACCESS_NETWORK_STATE,ACCESS_WIFI_STATE,BROADCAST_STICKY,CAMERA,INTERNET,READ_EXTERNAL_STORAGE,READ_PHONE_STATE,RECEIVE_BOOT_COMPLETED,RECORD_AUDIO,REQUEST_INSTALL_PACKAGES,USE_CREDENTIALS,VIBRATE,WAKE_LOCK,WRITE_EXTERNAL_STORAGE,com.google.android.c2dm.permission.RECEIVE,com.google.android.finsky.permission.BIND_GET_INSTALL_REFERRER_SERVICE,com.huawei.appmarket.service.commondata.permission.GET_COMMON_DATA,com.nis.app.permission.PROCESS_PUSH_MSG,com.nis.app.permission.PUSH_PROVIDER</permissions>
 			<nativecode>arm64-v8a,armeabi-v7a,x86,x86_64</nativecode>
+		</package>
+		<package>
+			<version>6.14.00</version>
+			<versioncode>5071459</versioncode>
+			<apkname>com.nis.app_6.14.00_revanced.apk</apkname>
+			<hash type="sha256">447daf161c4bb3a76f8feb1378e734cec00ce0cc6c73f011bc4cddf72bf96885</hash>
+			<size>44345461</size>
+			<sdkver>24</sdkver>
+			<targetSdkVersion>36</targetSdkVersion>
+			<added>2026-12-22</added>
+			<sig>5837ab34622f0917305f6d32bc00ab0a</sig>
+			<permissions>ACCESS_ADSERVICES_AD_ID,ACCESS_ADSERVICES_ATTRIBUTION,ACCESS_ADSERVICES_CUSTOM_AUDIENCE,ACCESS_ADSERVICES_TOPICS,ACCESS_COARSE_LOCATION,ACCESS_FINE_LOCATION,ACCESS_NETWORK_STATE,ACCESS_WIFI_STATE,CAMERA,CHANGE_NETWORK_STATE,DETECT_SCREEN_CAPTURE,FOREGROUND_SERVICE,FOREGROUND_SERVICE_MEDIA_PLAYBACK,INTERNET,MODIFY_AUDIO_SETTINGS,NFC,POST_NOTIFICATIONS,READ_BASIC_PHONE_STATE,READ_PHONE_STATE,RECEIVE_BOOT_COMPLETED,RECORD_AUDIO,USE_BIOMETRIC,USE_CREDENTIALS,USE_FINGERPRINT,VIBRATE,WAKE_LOCK,com.android.vending.BILLING,com.google.android.c2dm.permission.RECEIVE,com.google.android.finsky.permission.BIND_GET_INSTALL_REFERRER_SERVICE,com.google.android.gms.permission.AD_ID,com.google.android.providers.gsf.permission.READ_GSERVICES,com.huawei.appmarket.service.commondata.permission.GET_COMMON_DATA,com.nis.app.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION,com.samsung.android.mapsagent.permission.READ_APP_INFO,com.truecaller.permission.sdk.internal.read_account_state</permissions>
+			<nativecode>x86_64</nativecode>
 		</package>
 		<package>
 			<version>6.12.30</version>
@@ -550,8 +698,8 @@ Patches applied:
 			<version>2.1.6.5</version>
 			<versioncode>500</versioncode>
 			<apkname>o.o.joey_2.1.6.5_revanced.apk</apkname>
-			<hash type="sha256">c9cdce10b94475e83a01d83bb0e1375b78b47d47cbb95958ba81d146be2b6320</hash>
-			<size>21300006</size>
+			<hash type="sha256">a1d5cf2e944d1e735aef6a648784115efb64a3eb36c4e155b6414335295d7d60</hash>
+			<size>21369638</size>
 			<sdkver>21</sdkver>
 			<targetSdkVersion>34</targetSdkVersion>
 			<added>2026-11-16</added>
@@ -563,14 +711,13 @@ Patches applied:
 	<application id="com.microsoft.office.officelens.revanced">
 		<id>com.microsoft.office.officelens.revanced</id>
 		<added>2026-11-16</added>
-		<lastupdated>2026-11-16</lastupdated>
+		<lastupdated>2026-12-22</lastupdated>
 		<name>Lens</name>
 		<summary></summary>
 		<icon>com.microsoft.office.officelens.revanced.2004969699.png</icon>
 		<desc>ReVanced-patched build of com.microsoft.office.officelens.
 
 Patches applied:
-- INFO: &quot;Hide OneDrive migration&quot; succeeded
 - INFO: &quot;Change package name&quot; succeeded
 </desc>
 		<license>Unknown</license>
@@ -593,6 +740,20 @@ Patches applied:
 			<added>2026-11-16</added>
 			<sig>5837ab34622f0917305f6d32bc00ab0a</sig>
 			<permissions>ACCESS_DOWNLOAD_MANAGER,ACCESS_NETWORK_STATE,ACCESS_WIFI_STATE,AUTHENTICATE_ACCOUNTS,CAMERA,DOWNLOAD_WITHOUT_NOTIFICATION,FOREGROUND_SERVICE,INTERNET,MANAGE_ACCOUNTS,NFC,READ_EXTERNAL_STORAGE,READ_MEDIA_IMAGES,READ_MEDIA_VIDEO,READ_MEDIA_VISUAL_USER_SELECTED,RECEIVE_BOOT_COMPLETED,USE_CREDENTIALS,VIBRATE,WAKE_LOCK,WRITE_EXTERNAL_STORAGE,com.android.vending.CHECK_LICENSE</permissions>
+			<nativecode>arm64-v8a</nativecode>
+			<features>android.hardware.camera</features>
+		</package>
+		<package>
+			<version>16.0.13901.20210</version>
+			<versioncode>2002477787</versioncode>
+			<apkname>com.microsoft.office.officelens_16.0.13901.20210_revanced.apk</apkname>
+			<hash type="sha256">a018a77a7430785a7948016408a0aa983406615b6cbd56daed83004bc41489df</hash>
+			<size>56891228</size>
+			<sdkver>23</sdkver>
+			<targetSdkVersion>29</targetSdkVersion>
+			<added>2026-12-22</added>
+			<sig>5837ab34622f0917305f6d32bc00ab0a</sig>
+			<permissions>ACCESS_DOWNLOAD_MANAGER,ACCESS_NETWORK_STATE,AUTHENTICATE_ACCOUNTS,CAMERA,DOWNLOAD_WITHOUT_NOTIFICATION,GET_ACCOUNTS,INTERNET,MANAGE_ACCOUNTS,READ_EXTERNAL_STORAGE,RECEIVE_BOOT_COMPLETED,USE_CREDENTIALS,VIBRATE,WRITE_EXTERNAL_STORAGE</permissions>
 			<nativecode>arm64-v8a</nativecode>
 			<features>android.hardware.camera</features>
 		</package>
@@ -623,8 +784,8 @@ Patches applied:
 			<version>2.337</version>
 			<versioncode>2026080101</versioncode>
 			<apkname>eu.faircode.netguard_2.337_revanced.apk</apkname>
-			<hash type="sha256">fed42009fbb0381e6b35029089d9030c9861fb2af78bdfb4170553b16a5ccfc7</hash>
-			<size>3514172</size>
+			<hash type="sha256">c2c8687cdc0e20c2848d49c39f861bc6ecd7e827aeccfeee74b2126ad2acb33c</hash>
+			<size>3518268</size>
 			<sdkver>23</sdkver>
 			<targetSdkVersion>36</targetSdkVersion>
 			<added>2026-11-16</added>
@@ -649,14 +810,13 @@ Patches applied:
 	<application id="nl.sanomamedia.android.nu.revanced">
 		<id>nl.sanomamedia.android.nu.revanced</id>
 		<added>2026-11-16</added>
-		<lastupdated>2026-11-16</lastupdated>
+		<lastupdated>2026-12-22</lastupdated>
 		<name>NU.nl</name>
 		<summary></summary>
 		<icon>nl.sanomamedia.android.nu.revanced.210163.png</icon>
 		<desc>ReVanced-patched build of nl.sanomamedia.android.nu.
 
 Patches applied:
-- INFO: &quot;Spoof certificate&quot; succeeded
 - INFO: &quot;Change package name&quot; succeeded
 </desc>
 		<license>Unknown</license>
@@ -680,18 +840,30 @@ Patches applied:
 			<sig>5837ab34622f0917305f6d32bc00ab0a</sig>
 			<permissions>ACCESS_ADSERVICES_AD_ID,ACCESS_ADSERVICES_ATTRIBUTION,ACCESS_ADSERVICES_TOPICS,ACCESS_NETWORK_STATE,ACCESS_WIFI_STATE,AD_SERVICES_CONFIG,AUTHENTICATE_ACCOUNTS,CAMERA,FOREGROUND_SERVICE,GET_ACCOUNTS,INTERNET,MANAGE_ACCOUNTS,POST_NOTIFICATIONS,READ_EXTERNAL_STORAGE,RECEIVE_BOOT_COMPLETED,USE_CREDENTIALS,WAKE_LOCK,com.google.android.c2dm.permission.RECEIVE,com.google.android.finsky.permission.BIND_GET_INSTALL_REFERRER_SERVICE,com.google.android.gms.permission.AD_ID,dpg.identity.account.SESSION_PROVIDER,net.persgroep.persgroepidentificatieplatformoidcandroidsdk.SESSION_PROVIDER,net.persgroep.persgroepidentificatieplatformoidcandroidsdk.fourth.SESSION_PROVIDER,net.persgroep.persgroepidentificatieplatformoidcandroidsdk.second.SESSION_PROVIDER,net.persgroep.persgroepidentificatieplatformoidcandroidsdk.third.SESSION_PROVIDER,nl.sanomamedia.android.nu.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION</permissions>
 		</package>
+		<package>
+			<version>9.24.1</version>
+			<versioncode>200077</versioncode>
+			<apkname>nl.sanomamedia.android.nu_9.24.1_revanced.apk</apkname>
+			<hash type="sha256">18e9d8f9342f2e56c74d9fabd098db0ac7de4c086975494c582b38098e49496e</hash>
+			<size>37315125</size>
+			<sdkver>21</sdkver>
+			<targetSdkVersion>29</targetSdkVersion>
+			<added>2026-12-22</added>
+			<sig>5837ab34622f0917305f6d32bc00ab0a</sig>
+			<permissions>ACCESS_BACKGROUND_LOCATION,ACCESS_COARSE_LOCATION,ACCESS_NETWORK_STATE,ACCESS_WIFI_STATE,CAMERA,FOREGROUND_SERVICE,INTERNET,READ_EXTERNAL_STORAGE,RECEIVE_BOOT_COMPLETED,REORDER_TASKS,WAKE_LOCK,WRITE_EXTERNAL_STORAGE,com.google.android.c2dm.permission.RECEIVE,com.google.android.finsky.permission.BIND_GET_INSTALL_REFERRER_SERVICE</permissions>
+			<nativecode>arm64-v8a,armeabi,armeabi-v7a,mips,mips64,x86,x86_64</nativecode>
+		</package>
 	</application>
 	<application id="com.nousguide.android.orftvthek.revanced">
 		<id>com.nousguide.android.orftvthek.revanced</id>
 		<added>2026-11-16</added>
-		<lastupdated>2026-11-16</lastupdated>
+		<lastupdated>2026-12-22</lastupdated>
 		<name>ORF ON</name>
 		<summary></summary>
 		<icon>com.nousguide.android.orftvthek.revanced.5000190.png</icon>
 		<desc>ReVanced-patched build of com.nousguide.android.orftvthek.
 
 Patches applied:
-- INFO: &quot;Remove root detection&quot; succeeded
 - INFO: &quot;Change package name&quot; succeeded
 </desc>
 		<license>Unknown</license>
@@ -716,14 +888,27 @@ Patches applied:
 			<permissions>ACCESS_ADSERVICES_AD_ID,ACCESS_ADSERVICES_ATTRIBUTION,ACCESS_NETWORK_STATE,AD_SERVICES_CONFIG,FOREGROUND_SERVICE,FOREGROUND_SERVICE_MEDIA_PLAYBACK,INTERNET,POST_NOTIFICATIONS,RECEIVE_BOOT_COMPLETED,USE_LOOPBACK_INTERFACE,WAKE_LOCK,com.google.android.gms.permission.AD_ID,com.nousguide.android.orftvthek.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION</permissions>
 			<features>android.software.leanback</features>
 		</package>
+		<package>
+			<version>4.0.7.8</version>
+			<versioncode>407008</versioncode>
+			<apkname>com.nousguide.android.orftvthek_4.0.7.8_revanced.apk</apkname>
+			<hash type="sha256">3eae87d96cfe7bdc6cef2f359c0507c7ba9836ab6f25c6fb57e56d4d44d2dc61</hash>
+			<size>20659058</size>
+			<sdkver>16</sdkver>
+			<targetSdkVersion>29</targetSdkVersion>
+			<added>2026-12-22</added>
+			<sig>5837ab34622f0917305f6d32bc00ab0a</sig>
+			<permissions>ACCESS_NETWORK_STATE,FOREGROUND_SERVICE,INTERNET</permissions>
+			<nativecode>arm64-v8a,armeabi,armeabi-v7a,mips,mips64,x86,x86_64</nativecode>
+		</package>
 	</application>
 	<application id="com.pandora.android.revanced">
 		<id>com.pandora.android.revanced</id>
 		<added>2026-07-19</added>
-		<lastupdated>2026-11-16</lastupdated>
+		<lastupdated>2026-12-22</lastupdated>
 		<name>Pandora</name>
 		<summary></summary>
-		<icon>com.pandora.android.revanced.27001731.png</icon>
+		<icon>com.pandora.android.revanced.27001758.png</icon>
 		<desc>ReVanced-patched build of com.pandora.android.
 
 Patches applied:
@@ -739,7 +924,22 @@ Patches applied:
 		<tracker></tracker>
 		<author>ReVanced (patched)</author>
 		<marketversion></marketversion>
-		<marketvercode>27001731</marketvercode>
+		<marketvercode>27001758</marketvercode>
+		<package>
+			<version>2611.3</version>
+			<versioncode>27001758</versioncode>
+			<apkname>com.pandora.android_2611.3_revanced.apk</apkname>
+			<hash type="sha256">bd53f46da611dc59778945a82e855a8ecd342168baa9d2cf933c1049f85aaaba</hash>
+			<size>81435474</size>
+			<sdkver>24</sdkver>
+			<targetSdkVersion>36</targetSdkVersion>
+			<added>2026-12-22</added>
+			<sig>5837ab34622f0917305f6d32bc00ab0a</sig>
+			<permissions>ACCESS_NETWORK_STATE,ACCESS_WIFI_STATE,BLUETOOTH,BLUETOOTH_ADMIN,BLUETOOTH_CONNECT,FOREGROUND_SERVICE,FOREGROUND_SERVICE_CONNECTED_DEVICE,FOREGROUND_SERVICE_MEDIA_PLAYBACK,GET_ACCOUNTS,INTERNET,POST_NOTIFICATIONS,READ_EXTERNAL_STORAGE,READ_PHONE_STATE,RECEIVE_BOOT_COMPLETED,WAKE_LOCK,WRITE_EXTERNAL_STORAGE,com.amazon.privacypass.ATTEST,com.android.launcher.permission.INSTALL_SHORTCUT,com.android.providers.tv.permission.READ_EPG_DATA,com.android.providers.tv.permission.WRITE_EPG_DATA,com.android.vending.BILLING,com.google.android.c2dm.permission.RECEIVE,com.google.android.finsky.permission.BIND_GET_INSTALL_REFERRER_SERVICE,com.google.android.gms.permission.AD_ID,com.google.android.providers.gsf.permission.READ_GSERVICES,com.pandora.android.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION</permissions>
+			<uses-permission maxSdkVersion="32" name="android.permission.READ_EXTERNAL_STORAGE"/>
+			<uses-permission maxSdkVersion="32" name="android.permission.WRITE_EXTERNAL_STORAGE"/>
+			<nativecode>arm64-v8a,armeabi-v7a,x86,x86_64</nativecode>
+		</package>
 		<package>
 			<version>2611.1</version>
 			<versioncode>27001731</versioncode>
@@ -774,16 +974,13 @@ Patches applied:
 	<application id="com.microblink.photomath.revanced">
 		<id>com.microblink.photomath.revanced</id>
 		<added>2026-11-16</added>
-		<lastupdated>2026-11-16</lastupdated>
+		<lastupdated>2026-12-22</lastupdated>
 		<name>Photomath</name>
 		<summary></summary>
 		<icon>com.microblink.photomath.revanced.70001016.png</icon>
 		<desc>ReVanced-patched build of com.microblink.photomath.
 
 Patches applied:
-- INFO: &quot;Hide update popup&quot; succeeded
-- INFO: &quot;Spoof device ID&quot; succeeded
-- INFO: &quot;Unlock plus&quot; succeeded
 - INFO: &quot;Change package name&quot; succeeded
 </desc>
 		<license>Unknown</license>
@@ -806,6 +1003,20 @@ Patches applied:
 			<added>2026-11-16</added>
 			<sig>5837ab34622f0917305f6d32bc00ab0a</sig>
 			<permissions>ACCESS_ADSERVICES_AD_ID,ACCESS_ADSERVICES_ATTRIBUTION,ACCESS_NETWORK_STATE,CAMERA,INTERNET,POST_NOTIFICATIONS,VIBRATE,WAKE_LOCK,com.android.vending.BILLING,com.google.android.c2dm.permission.RECEIVE,com.google.android.finsky.permission.BIND_GET_INSTALL_REFERRER_SERVICE,com.google.android.gms.permission.AD_ID,com.microblink.photomath.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION</permissions>
+			<features>android.hardware.camera,android.hardware.camera.autofocus</features>
+		</package>
+		<package>
+			<version>4.2.3</version>
+			<versioncode>6000256</versioncode>
+			<apkname>com.microblink.photomath_4.2.3_revanced.apk</apkname>
+			<hash type="sha256">8682f3ea03cd8cb8e6616a44ea96eebb358ff648b0cf74212f89eb6524723ff0</hash>
+			<size>17600117</size>
+			<sdkver>16</sdkver>
+			<targetSdkVersion>29</targetSdkVersion>
+			<added>2026-12-22</added>
+			<sig>5837ab34622f0917305f6d32bc00ab0a</sig>
+			<permissions>ACCESS_NETWORK_STATE,CAMERA,INTERNET,VIBRATE,WAKE_LOCK,com.google.android.c2dm.permission.RECEIVE,com.google.android.finsky.permission.BIND_GET_INSTALL_REFERRER_SERVICE,com.google.android.providers.gsf.permission.READ_GSERVICES,com.microblink.photomath.permission.C2D_MESSAGE</permissions>
+			<nativecode>x86_64</nativecode>
 			<features>android.hardware.camera,android.hardware.camera.autofocus</features>
 		</package>
 	</application>
@@ -847,13 +1058,49 @@ Patches applied:
 			<nativecode>arm64-v8a,armeabi,armeabi-v7a,x86,x86_64</nativecode>
 		</package>
 	</application>
+	<application id="ch.protonmail.android.revanced">
+		<id>ch.protonmail.android.revanced</id>
+		<added>2026-12-22</added>
+		<lastupdated>2026-12-22</lastupdated>
+		<name>Proton Mail</name>
+		<summary></summary>
+		<desc>ReVanced-patched build of ch.protonmail.android.
+
+Patches applied:
+- INFO: &quot;Remove 'Sent from' signature&quot; succeeded
+- INFO: &quot;Remove free accounts limit&quot; succeeded
+- INFO: &quot;Change package name&quot; succeeded
+</desc>
+		<license>Unknown</license>
+		<categories>Multimedia</categories>
+		<category>Multimedia</category>
+		<web></web>
+		<source></source>
+		<tracker></tracker>
+		<author>ReVanced (patched)</author>
+		<marketversion></marketversion>
+		<marketvercode>11782</marketvercode>
+		<package>
+			<version>4.15.0</version>
+			<versioncode>11782</versioncode>
+			<apkname>ch.protonmail.android_4.15.0_revanced.apk</apkname>
+			<hash type="sha256">116663d72a388c725e6064ba22d4d6fe8c1f7940d22c400c6b8873e9c3067b70</hash>
+			<size>85111957</size>
+			<sdkver>28</sdkver>
+			<targetSdkVersion>34</targetSdkVersion>
+			<added>2026-12-22</added>
+			<sig>5837ab34622f0917305f6d32bc00ab0a</sig>
+			<permissions>ACCESS_NETWORK_STATE,CAMERA,FOREGROUND_SERVICE,FOREGROUND_SERVICE_DATA_SYNC,INTERNET,POST_NOTIFICATIONS,READ_CONTACTS,READ_EXTERNAL_STORAGE,RECEIVE_BOOT_COMPLETED,USE_BIOMETRIC,USE_FINGERPRINT,WAKE_LOCK,WRITE_EXTERNAL_STORAGE,ch.protonmail.android.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION,com.android.vending.BILLING,com.google.android.c2dm.permission.RECEIVE</permissions>
+			<nativecode>arm64-v8a,armeabi-v7a,x86,x86_64</nativecode>
+		</package>
+	</application>
 	<application id="ch.protonvpn.android.revanced">
 		<id>ch.protonvpn.android.revanced</id>
 		<added>2026-07-19</added>
-		<lastupdated>2026-08-08</lastupdated>
+		<lastupdated>2026-12-22</lastupdated>
 		<name>Proton VPN</name>
 		<summary></summary>
-		<icon>ch.protonvpn.android.revanced.605197200.png</icon>
+		<icon>ch.protonvpn.android.revanced.605197801.png</icon>
 		<desc>ReVanced-patched build of ch.protonvpn.android.
 
 Patches applied:
@@ -869,7 +1116,20 @@ Patches applied:
 		<tracker></tracker>
 		<author>ReVanced (patched)</author>
 		<marketversion></marketversion>
-		<marketvercode>605197200</marketvercode>
+		<marketvercode>605197801</marketvercode>
+		<package>
+			<version>5.19.78.1</version>
+			<versioncode>605197801</versioncode>
+			<apkname>ch.protonvpn.android_5.19.78.1_revanced.apk</apkname>
+			<hash type="sha256">a10388db614ca332f74091ca9b4d464e609826a216aacd5feea879d674c9c0b5</hash>
+			<size>65527902</size>
+			<sdkver>25</sdkver>
+			<targetSdkVersion>36</targetSdkVersion>
+			<added>2026-12-22</added>
+			<sig>5837ab34622f0917305f6d32bc00ab0a</sig>
+			<permissions>ACCESS_NETWORK_STATE,CAMERA,FOREGROUND_SERVICE,FOREGROUND_SERVICE_SYSTEM_EXEMPTED,INTERNET,POST_NOTIFICATIONS,QUERY_ALL_PACKAGES,RECEIVE_BOOT_COMPLETED,USE_BIOMETRIC,USE_FINGERPRINT,WAKE_LOCK,ch.protonvpn.android.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION</permissions>
+			<nativecode>arm64-v8a,armeabi,armeabi-v7a,mips,mips64,x86,x86_64</nativecode>
+		</package>
 		<package>
 			<version>5.19.72.0</version>
 			<versioncode>605197200</versioncode>
@@ -953,7 +1213,7 @@ Patches applied:
 	<application id="com.rarlab.rar.revanced">
 		<id>com.rarlab.rar.revanced</id>
 		<added>2026-11-16</added>
-		<lastupdated>2026-11-16</lastupdated>
+		<lastupdated>2026-12-22</lastupdated>
 		<name>RAR</name>
 		<summary></summary>
 		<icon>com.rarlab.rar.revanced.134.png</icon>
@@ -983,6 +1243,19 @@ Patches applied:
 			<added>2026-11-16</added>
 			<sig>5837ab34622f0917305f6d32bc00ab0a</sig>
 			<permissions>ACCESS_NETWORK_STATE,FOREGROUND_SERVICE,HIDE_OVERLAY_WINDOWS,INTERNET,MANAGE_EXTERNAL_STORAGE,POST_NOTIFICATIONS,READ_EXTERNAL_STORAGE,RECEIVE_BOOT_COMPLETED,REQUEST_INSTALL_PACKAGES,WAKE_LOCK,WRITE_EXTERNAL_STORAGE,com.android.vending.BILLING,com.rarlab.rar.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION</permissions>
+		</package>
+		<package>
+			<version>7.22.build132</version>
+			<versioncode>132</versioncode>
+			<apkname>com.rarlab.rar_7.22.build132_revanced.apk</apkname>
+			<hash type="sha256">778c06fca0a2743cc90bc5b03ea61f21dd703300da3dde8880fad62204a65318</hash>
+			<size>7466842</size>
+			<sdkver>21</sdkver>
+			<targetSdkVersion>36</targetSdkVersion>
+			<added>2026-12-22</added>
+			<sig>5837ab34622f0917305f6d32bc00ab0a</sig>
+			<permissions>ACCESS_NETWORK_STATE,FOREGROUND_SERVICE,HIDE_OVERLAY_WINDOWS,INTERNET,MANAGE_EXTERNAL_STORAGE,POST_NOTIFICATIONS,READ_EXTERNAL_STORAGE,RECEIVE_BOOT_COMPLETED,REQUEST_INSTALL_PACKAGES,WAKE_LOCK,WRITE_EXTERNAL_STORAGE,com.android.vending.BILLING,com.rarlab.rar.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION</permissions>
+			<nativecode>arm64-v8a,armeabi-v7a,x86,x86_64</nativecode>
 		</package>
 	</application>
 	<application id="com.google.android.apps.recorder.revanced">
@@ -1025,7 +1298,7 @@ Patches applied:
 	<application id="free.reddit.news.revanced">
 		<id>free.reddit.news.revanced</id>
 		<added>2026-11-16</added>
-		<lastupdated>2026-11-16</lastupdated>
+		<lastupdated>2026-12-22</lastupdated>
 		<name>Relay</name>
 		<summary></summary>
 		<icon>free.reddit.news.revanced.641.png</icon>
@@ -1056,6 +1329,19 @@ Patches applied:
 			<permissions>ACCESS_NETWORK_STATE,ACCESS_WIFI_STATE,FOREGROUND_SERVICE,INTERNET,POST_NOTIFICATIONS,READ_EXTERNAL_STORAGE,VIBRATE,WAKE_LOCK,WRITE_EXTERNAL_STORAGE,com.android.vending.BILLING,com.applovin.array.apphub.permission.BIND_APPHUB_SERVICE,com.google.android.c2dm.permission.RECEIVE,com.google.android.finsky.permission.BIND_GET_INSTALL_REFERRER_SERVICE,com.google.android.gms.permission.AD_ID,free.reddit.news.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION</permissions>
 			<uses-permission maxSdkVersion="29" name="android.permission.READ_EXTERNAL_STORAGE"/>
 			<uses-permission maxSdkVersion="29" name="android.permission.WRITE_EXTERNAL_STORAGE"/>
+			<nativecode>arm64-v8a,armeabi-v7a,x86,x86_64</nativecode>
+		</package>
+		<package>
+			<version>10.0.70</version>
+			<versioncode>583</versioncode>
+			<apkname>free.reddit.news_10.0.70_revanced.apk</apkname>
+			<hash type="sha256">48ff524d93acac83cd20312744c01c9bfcaaf2ad5e2472a36c6f252bff0b5115</hash>
+			<size>15958088</size>
+			<sdkver>21</sdkver>
+			<targetSdkVersion>31</targetSdkVersion>
+			<added>2026-12-22</added>
+			<sig>5837ab34622f0917305f6d32bc00ab0a</sig>
+			<permissions>ACCESS_NETWORK_STATE,ACCESS_WIFI_STATE,FOREGROUND_SERVICE,INTERNET,READ_EXTERNAL_STORAGE,RECEIVE_BOOT_COMPLETED,VIBRATE,WAKE_LOCK,WRITE_EXTERNAL_STORAGE,com.android.vending.BILLING,com.google.android.finsky.permission.BIND_GET_INSTALL_REFERRER_SERVICE,com.google.android.gms.permission.AD_ID</permissions>
 			<nativecode>arm64-v8a,armeabi-v7a,x86,x86_64</nativecode>
 		</package>
 	</application>
@@ -1209,13 +1495,14 @@ Patches applied:
 	<application id="pl.solidexplorer2.revanced">
 		<id>pl.solidexplorer2.revanced</id>
 		<added>2026-11-16</added>
-		<lastupdated>2026-11-16</lastupdated>
+		<lastupdated>2026-12-22</lastupdated>
 		<name>Solid Explorer</name>
 		<summary></summary>
 		<icon>pl.solidexplorer2.revanced.306041.png</icon>
 		<desc>ReVanced-patched build of pl.solidexplorer2.
 
 Patches applied:
+- INFO: &quot;Remove file size limit&quot; succeeded
 - INFO: &quot;Change package name&quot; succeeded
 </desc>
 		<license>Unknown</license>
@@ -1240,6 +1527,57 @@ Patches applied:
 			<permissions>ACCESS_ADSERVICES_AD_ID,ACCESS_ADSERVICES_ATTRIBUTION,ACCESS_ADSERVICES_TOPICS,ACCESS_NETWORK_STATE,ACCESS_WIFI_STATE,CHANGE_WIFI_STATE,FOREGROUND_SERVICE,FOREGROUND_SERVICE_DATA_SYNC,FOREGROUND_SERVICE_MEDIA_PLAYBACK,GET_ACCOUNTS,INTERNET,MANAGE_EXTERNAL_STORAGE,NFC,PACKAGE_USAGE_STATS,POST_NOTIFICATIONS,QUERY_ALL_PACKAGES,READ_EXTERNAL_STORAGE,READ_PHONE_STATE,REQUEST_DELETE_PACKAGES,REQUEST_INSTALL_PACKAGES,RUN_USER_INITIATED_JOBS,SET_WALLPAPER,USE_BIOMETRIC,USE_FINGERPRINT,VIBRATE,WAKE_LOCK,WRITE_EXTERNAL_STORAGE,WRITE_SETTINGS,com.android.launcher.permission.INSTALL_SHORTCUT,com.android.vending.BILLING,com.android.vending.CHECK_LICENSE,com.google.android.c2dm.permission.RECEIVE,com.google.android.finsky.permission.BIND_GET_INSTALL_REFERRER_SERVICE,com.google.android.gms.permission.AD_ID,com.google.android.providers.gsf.permission.READ_GSERVICES,moe.shizuku.manager.permission.API_V23,pl.solidexplorer2.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION</permissions>
 			<uses-permission maxSdkVersion="18" name="android.permission.READ_EXTERNAL_STORAGE"/>
 		</package>
+		<package>
+			<version>2.8.63</version>
+			<versioncode>200311</versioncode>
+			<apkname>pl.solidexplorer2_2.8.63_revanced.apk</apkname>
+			<hash type="sha256">b7992c9c4bc5cba5b3a608e805233b249c8a7cb8ee191743703d95905b2f528a</hash>
+			<size>23153006</size>
+			<sdkver>19</sdkver>
+			<targetSdkVersion>35</targetSdkVersion>
+			<added>2026-12-22</added>
+			<sig>5837ab34622f0917305f6d32bc00ab0a</sig>
+			<permissions>ACCESS_ADSERVICES_AD_ID,ACCESS_ADSERVICES_ATTRIBUTION,ACCESS_ADSERVICES_TOPICS,ACCESS_NETWORK_STATE,ACCESS_WIFI_STATE,CHANGE_WIFI_STATE,FOREGROUND_SERVICE,FOREGROUND_SERVICE_DATA_SYNC,FOREGROUND_SERVICE_MEDIA_PLAYBACK,GET_ACCOUNTS,INTERNET,MANAGE_EXTERNAL_STORAGE,NFC,POST_NOTIFICATIONS,QUERY_ALL_PACKAGES,READ_EXTERNAL_STORAGE,READ_PHONE_STATE,REQUEST_DELETE_PACKAGES,REQUEST_INSTALL_PACKAGES,RUN_USER_INITIATED_JOBS,SET_WALLPAPER,USE_FINGERPRINT,VIBRATE,WAKE_LOCK,WRITE_EXTERNAL_STORAGE,WRITE_SETTINGS,com.android.launcher.permission.INSTALL_SHORTCUT,com.android.vending.BILLING,com.android.vending.CHECK_LICENSE,com.google.android.finsky.permission.BIND_GET_INSTALL_REFERRER_SERVICE,com.google.android.gms.permission.AD_ID,moe.shizuku.manager.permission.API_V23,pl.solidexplorer2.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION</permissions>
+			<uses-permission maxSdkVersion="18" name="android.permission.READ_EXTERNAL_STORAGE"/>
+			<nativecode>x86_64</nativecode>
+		</package>
+	</application>
+	<application id="com.spotify.music.revanced">
+		<id>com.spotify.music.revanced</id>
+		<added>2026-12-22</added>
+		<lastupdated>2026-12-22</lastupdated>
+		<name>Spotify</name>
+		<summary></summary>
+		<icon>com.spotify.music.revanced.41685233.png</icon>
+		<desc>ReVanced-patched build of com.spotify.music.
+
+Patches applied:
+- INFO: &quot;Change package name&quot; succeeded
+</desc>
+		<license>Unknown</license>
+		<categories>Multimedia</categories>
+		<category>Multimedia</category>
+		<web></web>
+		<source></source>
+		<tracker></tracker>
+		<author>ReVanced (patched)</author>
+		<marketversion></marketversion>
+		<marketvercode>41685233</marketvercode>
+		<package>
+			<version>8.4.90.722</version>
+			<versioncode>41685233</versioncode>
+			<apkname>com.spotify.music_8.4.90.722_revanced.apk</apkname>
+			<hash type="sha256">f0b0486bd2d4be11447172d0e9c9c0c08b9fa28fdc2d187c843de47e8baa4589</hash>
+			<size>5522348</size>
+			<sdkver>25</sdkver>
+			<targetSdkVersion>27</targetSdkVersion>
+			<added>2026-12-22</added>
+			<sig>5837ab34622f0917305f6d32bc00ab0a</sig>
+			<permissions>ACCESS_NETWORK_STATE,INTERNET,READ_EXTERNAL_STORAGE,READ_PHONE_STATE,WAKE_LOCK,WRITE_EXTERNAL_STORAGE</permissions>
+			<uses-permission maxSdkVersion="22" name="android.permission.READ_PHONE_STATE"/>
+			<nativecode>armeabi-v7a</nativecode>
+			<features>android.hardware.type.watch</features>
+		</package>
 	</application>
 	<application id="com.laurencedawson.reddit_sync.revanced">
 		<id>com.laurencedawson.reddit_sync.revanced</id>
@@ -1254,9 +1592,7 @@ Patches applied:
 - INFO: &quot;Disable Sync for Lemmy bottom sheet&quot; succeeded
 - INFO: &quot;Disable ads&quot; succeeded
 - INFO: &quot;Fix /s/ links&quot; succeeded
-- INFO: &quot;Fix Redgifs API&quot; succeeded
 - INFO: &quot;Fix post thumbnails&quot; succeeded
-- INFO: &quot;Fix video downloads&quot; succeeded
 - INFO: &quot;Change package name&quot; succeeded
 </desc>
 		<license>Unknown</license>
@@ -1272,13 +1608,14 @@ Patches applied:
 			<version>v23.06.30-13:39</version>
 			<versioncode>23033</versioncode>
 			<apkname>com.laurencedawson.reddit_sync_v23.06.30-13_39_revanced.apk</apkname>
-			<hash type="sha256">7d0c71552930fddec6959f8d4cae0ebfd360ca08e4b2fc3cd6b9d443e791037c</hash>
-			<size>15454442</size>
+			<hash type="sha256">67ed5546b30df2c9530631ffd86a494044370d8d7fa9fac7e9b903a80abdc0a0</hash>
+			<size>30228743</size>
 			<sdkver>23</sdkver>
 			<targetSdkVersion>33</targetSdkVersion>
 			<added>2026-11-16</added>
 			<sig>5837ab34622f0917305f6d32bc00ab0a</sig>
 			<permissions>ACCESS_NETWORK_STATE,ACCESS_WIFI_STATE,FOREGROUND_SERVICE,INTERNET,POST_NOTIFICATIONS,RECEIVE_BOOT_COMPLETED,USE_BIOMETRIC,USE_FINGERPRINT,VIBRATE,WAKE_LOCK,com.android.vending.BILLING,com.android.vending.CHECK_LICENSE,com.google.android.c2dm.permission.RECEIVE,com.google.android.finsky.permission.BIND_GET_INSTALL_REFERRER_SERVICE,com.google.android.gms.permission.AD_ID,com.google.android.providers.gsf.permission.READ_GSERVICES,com.laurencedawson.reddit_sync.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION</permissions>
+			<nativecode>arm64-v8a</nativecode>
 		</package>
 	</application>
 	<application id="io.syncapps.lemmy_sync.revanced">
@@ -1347,10 +1684,10 @@ Patches applied:
 	<application id="com.ticktick.task.revanced">
 		<id>com.ticktick.task.revanced</id>
 		<added>2026-08-18</added>
-		<lastupdated>2026-08-18</lastupdated>
+		<lastupdated>2026-12-22</lastupdated>
 		<name>TickTick</name>
 		<summary></summary>
-		<icon>com.ticktick.task.revanced.30.png</icon>
+		<icon>com.ticktick.task.revanced.4861.png</icon>
 		<desc>ReVanced-patched build of com.ticktick.task.
 
 Patches applied:
@@ -1364,7 +1701,20 @@ Patches applied:
 		<tracker></tracker>
 		<author>ReVanced (patched)</author>
 		<marketversion></marketversion>
-		<marketvercode>30</marketvercode>
+		<marketvercode>4861</marketvercode>
+		<package>
+			<version>4.8.6</version>
+			<versioncode>4861</versioncode>
+			<apkname>com.ticktick.task_4.8.6_revanced.apk</apkname>
+			<hash type="sha256">a32790441ad32d4d1f4da75da12bd9fe5700e798372031221a1bf12fb0c42ecd</hash>
+			<size>17943336</size>
+			<sdkver>15</sdkver>
+			<targetSdkVersion>28</targetSdkVersion>
+			<added>2026-12-22</added>
+			<sig>5837ab34622f0917305f6d32bc00ab0a</sig>
+			<permissions>ACCESS_COARSE_LOCATION,ACCESS_FINE_LOCATION,ACCESS_NETWORK_STATE,ACCESS_WIFI_STATE,FOREGROUND_SERVICE,GET_ACCOUNTS,INTERNET,MANAGE_ACCOUNTS,READ_CALENDAR,READ_CONTACTS,READ_EXTERNAL_STORAGE,RECEIVE_BOOT_COMPLETED,RECORD_AUDIO,SYSTEM_ALERT_WINDOW,USE_CREDENTIALS,USE_FINGERPRINT,VIBRATE,WAKE_LOCK,WRITE_EXTERNAL_STORAGE,com.android.vending.BILLING,com.anydo.provider.permission.READ_ANYDO_TASKS,com.google.android.c2dm.permission.RECEIVE,com.google.android.finsky.permission.BIND_GET_INSTALL_REFERRER_SERVICE,com.google.android.providers.gsf.permission.READ_GSERVICES,com.samsung.android.providers.context.permission.WRITE_USE_APP_FEATURE_SURVEY,com.ticktick.task.permission.READ_TASKS,com.ticktick.task.permission.WEAR_DATA_CHANGED_BROADCAST,com.ticktick.task.permission.signature,com.todoroo.astrid.READ,org.dayup.gtask.permission.READ_TASKS,org.dayup.gtask.v2.permission.READ_TASKS</permissions>
+			<nativecode>arm64-v8a,armeabi-v7a,x86,x86_64</nativecode>
+		</package>
 		<package>
 			<version>3.0</version>
 			<versioncode>30</versioncode>
@@ -1419,7 +1769,7 @@ Patches applied:
 	<application id="com.tumblr.revanced">
 		<id>com.tumblr.revanced</id>
 		<added>2026-11-16</added>
-		<lastupdated>2026-11-16</lastupdated>
+		<lastupdated>2026-12-22</lastupdated>
 		<name>Tumblr</name>
 		<summary></summary>
 		<desc>ReVanced-patched build of com.tumblr.
@@ -1450,6 +1800,19 @@ Patches applied:
 			<permissions>ACCESS_ADSERVICES_AD_ID,ACCESS_ADSERVICES_ATTRIBUTION,ACCESS_ADSERVICES_TOPICS,ACCESS_NETWORK_STATE,ACCESS_WIFI_STATE,CAMERA,DETECT_SCREEN_CAPTURE,DOWNLOAD_WITHOUT_NOTIFICATION,FOREGROUND_SERVICE,FOREGROUND_SERVICE_MEDIA_PLAYBACK,INTERNET,POST_NOTIFICATIONS,READ_APP_BADGE,READ_EXTERNAL_STORAGE,READ_MEDIA_IMAGES,READ_MEDIA_VIDEO,READ_SYNC_SETTINGS,RECEIVE_BOOT_COMPLETED,RECORD_AUDIO,USE_BIOMETRIC,USE_FINGERPRINT,WAKE_LOCK,WRITE_EXTERNAL_STORAGE,WRITE_SYNC_SETTINGS,com.amazon.privacypass.ATTEST,com.anddoes.launcher.permission.UPDATE_COUNT,com.android.launcher.permission.INSTALL_SHORTCUT,com.android.vending.BILLING,com.google.android.c2dm.permission.RECEIVE,com.google.android.finsky.permission.BIND_GET_INSTALL_REFERRER_SERVICE,com.google.android.gms.permission.AD_ID,com.htc.launcher.permission.READ_SETTINGS,com.htc.launcher.permission.UPDATE_SHORTCUT,com.huawei.android.launcher.permission.CHANGE_BADGE,com.huawei.android.launcher.permission.READ_SETTINGS,com.huawei.android.launcher.permission.WRITE_SETTINGS,com.majeur.launcher.permission.UPDATE_BADGE,com.oppo.launcher.permission.READ_SETTINGS,com.oppo.launcher.permission.WRITE_SETTINGS,com.sec.android.provider.badge.permission.READ,com.sec.android.provider.badge.permission.WRITE,com.sonyericsson.home.permission.BROADCAST_BADGE,com.sonymobile.home.permission.PROVIDER_INSERT_BADGE,com.tumblr.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION,com.tumblr.permissions.RECEIVER,me.everything.badger.permission.BADGE_COUNT_READ,me.everything.badger.permission.BADGE_COUNT_WRITE</permissions>
 			<uses-permission maxSdkVersion="32" name="android.permission.READ_EXTERNAL_STORAGE"/>
 			<uses-permission maxSdkVersion="32" name="android.permission.WRITE_EXTERNAL_STORAGE"/>
+		</package>
+		<package>
+			<version>11.4.2.14</version>
+			<versioncode>111040214</versioncode>
+			<apkname>com.tumblr_11.4.2.14_revanced.apk</apkname>
+			<hash type="sha256">98456faeeb8f5a83d73f2fcef16bbf53e741ced044aa109ebcefe29e44899a3e</hash>
+			<size>20813033</size>
+			<sdkver>19</sdkver>
+			<targetSdkVersion>25</targetSdkVersion>
+			<added>2026-12-22</added>
+			<sig>5837ab34622f0917305f6d32bc00ab0a</sig>
+			<permissions>ACCESS_COARSE_LOCATION,ACCESS_NETWORK_STATE,ACCESS_WIFI_STATE,AUTHENTICATE_ACCOUNTS,CAMERA,GET_ACCOUNTS,INTERNET,MANAGE_ACCOUNTS,READ_APP_BADGE,READ_CONTACTS,READ_EXTERNAL_STORAGE,READ_SYNC_SETTINGS,RECEIVE_BOOT_COMPLETED,REQUEST_INSTALL_PACKAGES,WAKE_LOCK,WRITE_EXTERNAL_STORAGE,WRITE_SYNC_SETTINGS,com.anddoes.launcher.permission.UPDATE_COUNT,com.android.launcher.permission.INSTALL_SHORTCUT,com.google.android.c2dm.permission.RECEIVE,com.google.android.finsky.permission.BIND_GET_INSTALL_REFERRER_SERVICE,com.htc.launcher.permission.READ_SETTINGS,com.htc.launcher.permission.UPDATE_SHORTCUT,com.huawei.android.launcher.permission.CHANGE_BADGE,com.huawei.android.launcher.permission.READ_SETTINGS,com.huawei.android.launcher.permission.WRITE_SETTINGS,com.majeur.launcher.permission.UPDATE_BADGE,com.oppo.launcher.permission.READ_SETTINGS,com.oppo.launcher.permission.WRITE_SETTINGS,com.sec.android.provider.badge.permission.READ,com.sec.android.provider.badge.permission.WRITE,com.sonyericsson.home.permission.BROADCAST_BADGE,com.sonymobile.home.permission.PROVIDER_INSERT_BADGE,com.tumblr.SERVICE_PERMISSION,com.tumblr.permission.C2D_MESSAGE,me.everything.badger.permission.BADGE_COUNT_READ,me.everything.badger.permission.BADGE_COUNT_WRITE</permissions>
+			<nativecode>armeabi-v7a,x86</nativecode>
 		</package>
 	</application>
 	<application id="at.willhaben.revanced">

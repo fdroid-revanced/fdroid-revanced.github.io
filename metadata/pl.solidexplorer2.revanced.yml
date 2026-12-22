@@ -6,4 +6,5 @@ Description: |
   ReVanced-patched build of pl.solidexplorer2.
 
   Patches applied:
+  - INFO: "Remove file size limit" succeeded
   - INFO: "Change package name" succeeded

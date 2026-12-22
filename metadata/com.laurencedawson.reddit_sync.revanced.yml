@@ -9,7 +9,5 @@ Description: |
   - INFO: "Disable Sync for Lemmy bottom sheet" succeeded
   - INFO: "Disable ads" succeeded
   - INFO: "Fix /s/ links" succeeded
-  - INFO: "Fix Redgifs API" succeeded
   - INFO: "Fix post thumbnails" succeeded
-  - INFO: "Fix video downloads" succeeded
   - INFO: "Change package name" succeeded
