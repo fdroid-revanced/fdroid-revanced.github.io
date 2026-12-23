@@ -10,7 +10,7 @@
     "-c"
   ],
   "disabled": [],
-  "endTimestamp": 1798040531836,
+  "endTimestamp": 1798060772661,
   "failedBuilds": {},
   "jarsigner": "/home/runner/.local/share/mise/installs/java/temurin-21.0.7+6.0.LTS/bin/jarsigner",
   "keytool": "/home/runner/.local/share/mise/installs/java/temurin-21.0.7+6.0.LTS/bin/keytool",
@@ -22,6 +22,7 @@
     "ch.protonmail.android.revanced",
     "ch.protonvpn.android.revanced",
     "com.adobe.photoshopmix.revanced",
+    "com.amazon.mShop.android.shopping.revanced",
     "com.andrewshu.android.reddit.revanced",
     "com.bandcamp.android.revanced",
     "com.ebay.kleinanzeigen.revanced",
@@ -66,6 +67,7 @@
     "ch.protonmail.android.revanced",
     "ch.protonvpn.android.revanced",
     "com.adobe.photoshopmix.revanced",
+    "com.amazon.mShop.android.shopping.revanced",
     "com.andrewshu.android.reddit.revanced",
     "com.bandcamp.android.revanced",
     "com.ebay.kleinanzeigen.revanced",
@@ -110,6 +112,7 @@
     "ch.protonmail.android.revanced",
     "ch.protonvpn.android.revanced",
     "com.adobe.photoshopmix.revanced",
+    "com.amazon.mShop.android.shopping.revanced",
     "com.andrewshu.android.reddit.revanced",
     "com.bandcamp.android.revanced",
     "com.ebay.kleinanzeigen.revanced",
@@ -147,14 +150,14 @@
     "reddit.news.revanced"
   ],
   "stages": {
-    "delete_disabled_builds": 1798040443772,
-    "index.make repo": 1798040529305,
-    "prepare_apps repo": 1798040529302,
-    "process_apks": 1798040443772,
-    "read_added_date_from_all_apks": 1798040529301,
-    "remove_apks": 1798040529295,
-    "scan_repo_files": 1798040529294
+    "delete_disabled_builds": 1798060712086,
+    "index.make repo": 1798060770879,
+    "prepare_apps repo": 1798060770877,
+    "process_apks": 1798060712086,
+    "read_added_date_from_all_apks": 1798060770877,
+    "remove_apks": 1798060770872,
+    "scan_repo_files": 1798060770872
   },
-  "startTimestamp": 1798040443000,
+  "startTimestamp": 1798060711000,
   "subcommand": "update"
 }
