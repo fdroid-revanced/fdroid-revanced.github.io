@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <fdroid>
-	<repo icon="icon.png" name="ReVanced F-Droid" pubkey="308203843082026ca0030201020209008ff6b12b8bb8dec1300d06092a864886f70d01010c0500306f310b30090603550406130255533110300e06035504081307556e6b6e6f776e3110300e06035504071307556e6b6e6f776e31143012060355040a130b726576616e636564626f743110300e060355040b1307462d44726f6964311430120603550403130b726576616e636564626f743020170d3236303731393139353930315a180f32303533313230343139353930315a306f310b30090603550406130255533110300e06035504081307556e6b6e6f776e3110300e06035504071307556e6b6e6f776e31143012060355040a130b726576616e636564626f743110300e060355040b1307462d44726f6964311430120603550403130b726576616e636564626f7430820122300d06092a864886f70d01010105000382010f003082010a0282010100d751c3d499c555da6646cf761066fcc62e6e5841b14dbcf13863c830bda61fdb29eaba3c7d4e13932e4776ec38f3b61f658e7324989de9500d51a12dfc16b1750183686ecf2c470902bb89dc458636dfc3242f003aa7aa94198b8c5fd9160974f2146f1a43a1c819b6c77a3223349a7875c37804ce85a18000f49542f9aa7da1b2f7519182e8abae5a7b813a79ea0c9526d116e38d088ae533e0998ddd3fc5fcc673d6a855a62220c3d2f411a413f6560e902009b264ed631f130c9575b4e5fff8884e598cd2a02ab808efec9a62dc103fcc63f5b8e92ef1697e8654b4f8f3065936e1ffd4822271d83398ad957061e2349dc0c856f361708dc06b2656eb58970203010001a321301f301d0603551d0e041604143e7dcf8a11387332fc45f05389fbf70649df821d300d06092a864886f70d01010c050003820101002107522f45f6163562fbe8e1cea447942928bbb35c8881dce239f27b47592a6292e8f4ab45bd05b9ad002df5345cd69c781916e3c5c9b62439118e9f233c47061af8cf5835aa7747315ddc04998adabd331e813a2a31b495ba0e3c0b94d1dae306423e57f1390c9a09c2a1c2fad186b00127259fddbfc1c3dcf1176da37408f59001dabc9f26e5c6320346bf9e6e6644a80d0880187afe88880a7ab7d67909493ec99c4e3f0eda8a4d0b023f0165037965e14a4411a69a7eab977ca00eff97d812456fa2cff5a6f6308e80298b0f321c2518078c498f6e699accf13255d0815ef71db57e1c6f67e26c087c3bd77ffa8daefb5a162811ef569192d446be958e4c" timestamp="1798315644" url="https://fdroid-revanced.github.io/repo" version="20002">
+	<repo icon="icon.png" name="ReVanced F-Droid" pubkey="308203843082026ca0030201020209008ff6b12b8bb8dec1300d06092a864886f70d01010c0500306f310b30090603550406130255533110300e06035504081307556e6b6e6f776e3110300e06035504071307556e6b6e6f776e31143012060355040a130b726576616e636564626f743110300e060355040b1307462d44726f6964311430120603550403130b726576616e636564626f743020170d3236303731393139353930315a180f32303533313230343139353930315a306f310b30090603550406130255533110300e06035504081307556e6b6e6f776e3110300e06035504071307556e6b6e6f776e31143012060355040a130b726576616e636564626f743110300e060355040b1307462d44726f6964311430120603550403130b726576616e636564626f7430820122300d06092a864886f70d01010105000382010f003082010a0282010100d751c3d499c555da6646cf761066fcc62e6e5841b14dbcf13863c830bda61fdb29eaba3c7d4e13932e4776ec38f3b61f658e7324989de9500d51a12dfc16b1750183686ecf2c470902bb89dc458636dfc3242f003aa7aa94198b8c5fd9160974f2146f1a43a1c819b6c77a3223349a7875c37804ce85a18000f49542f9aa7da1b2f7519182e8abae5a7b813a79ea0c9526d116e38d088ae533e0998ddd3fc5fcc673d6a855a62220c3d2f411a413f6560e902009b264ed631f130c9575b4e5fff8884e598cd2a02ab808efec9a62dc103fcc63f5b8e92ef1697e8654b4f8f3065936e1ffd4822271d83398ad957061e2349dc0c856f361708dc06b2656eb58970203010001a321301f301d0603551d0e041604143e7dcf8a11387332fc45f05389fbf70649df821d300d06092a864886f70d01010c050003820101002107522f45f6163562fbe8e1cea447942928bbb35c8881dce239f27b47592a6292e8f4ab45bd05b9ad002df5345cd69c781916e3c5c9b62439118e9f233c47061af8cf5835aa7747315ddc04998adabd331e813a2a31b495ba0e3c0b94d1dae306423e57f1390c9a09c2a1c2fad186b00127259fddbfc1c3dcf1176da37408f59001dabc9f26e5c6320346bf9e6e6644a80d0880187afe88880a7ab7d67909493ec99c4e3f0eda8a4d0b023f0165037965e14a4411a69a7eab977ca00eff97d812456fa2cff5a6f6308e80298b0f321c2518078c498f6e699accf13255d0815ef71db57e1c6f67e26c087c3bd77ffa8daefb5a162811ef569192d446be958e4c" timestamp="1798343155" url="https://fdroid-revanced.github.io/repo" version="20002">
 		<description>Unofficial F-Droid simple-binary repository of ReVanced-patched applications, built by revancedbot on GitHub Actions.</description>
 	</repo>
 	<application id="com.adobe.photoshopmix.revanced">
@@ -143,7 +143,7 @@ Patches applied:
 			<version>3.3.6</version>
 			<versioncode>220489</versioncode>
 			<apkname>com.bandcamp.android_3.3.6_revanced.apk</apkname>
-			<hash type="sha256">749f8c7fb74ad21068c65cb0d5b12071fc6aa577e3408f470a2efac88dc05839</hash>
+			<hash type="sha256">20aab70f5c73b2fe406bb6b1ddcb9a9270e980bd7d4475ad7e67c133ab852e72</hash>
 			<size>15069645</size>
 			<sdkver>24</sdkver>
 			<targetSdkVersion>36</targetSdkVersion>
@@ -196,8 +196,8 @@ Patches applied:
 			<version>1.12.1</version>
 			<versioncode>210011201</versioncode>
 			<apkname>com.rubenmayayo.reddit_1.12.1_revanced.apk</apkname>
-			<hash type="sha256">edef8514ec30ab17c5ac072725147e66750eeecb58173d42c7dcf9906872c03a</hash>
-			<size>16130093</size>
+			<hash type="sha256">052430e9a82a422f08de4c73426fe8de03fa761ff36c9cdd03b9ad322a52c2ea</hash>
+			<size>16134189</size>
 			<sdkver>21</sdkver>
 			<targetSdkVersion>29</targetSdkVersion>
 			<added>2026-12-22</added>
@@ -232,8 +232,8 @@ Patches applied:
 			<version>11.7.0</version>
 			<versioncode>16700</versioncode>
 			<apkname>com.ebay.kleinanzeigen_11.7.0_revanced.apk</apkname>
-			<hash type="sha256">ff248743ffbb6b73cb589b65d326d01a657060662b38ef6c1111dc5997839f41</hash>
-			<size>33136827</size>
+			<hash type="sha256">1a54e4373eb13a56f9d4f128ea4a81959d95e0f009555f234cb363316b73d570</hash>
+			<size>33120443</size>
 			<sdkver>19</sdkver>
 			<targetSdkVersion>29</targetSdkVersion>
 			<added>2026-12-22</added>
@@ -303,8 +303,8 @@ Patches applied:
 			<version>153.10198.20221007</version>
 			<versioncode>10198</versioncode>
 			<apkname>com.mobilefootie.wc2010_153.10198.20221007_revanced.apk</apkname>
-			<hash type="sha256">7a7b1cede4bd98cadbfefd54f07d1e26cde4d843bc94cbca305e21fc247779a4</hash>
-			<size>21889021</size>
+			<hash type="sha256">17121a210905a7b13904b4ed0befa455b05c24681ede683c8e61e42c492d7a87</hash>
+			<size>21909501</size>
 			<sdkver>21</sdkver>
 			<targetSdkVersion>33</targetSdkVersion>
 			<added>2026-12-22</added>
@@ -379,8 +379,8 @@ Patches applied:
 			<version>2.8.5</version>
 			<versioncode>122</versioncode>
 			<apkname>com.myprog.hexedit_2.8.5_revanced.apk</apkname>
-			<hash type="sha256">ab8f936372dfaa729ace3407af21120693eca8641eb2a1b4f80bd54fba130c85</hash>
-			<size>4065317</size>
+			<hash type="sha256">8c02d2094d466ada9b1185f09117f06c65c5c18e47f593798ff0568345ced90f</hash>
+			<size>4069413</size>
 			<sdkver>18</sdkver>
 			<targetSdkVersion>29</targetSdkVersion>
 			<added>2026-11-16</added>
@@ -415,8 +415,8 @@ Patches applied:
 			<version>5.7.1</version>
 			<versioncode>2026112702</versioncode>
 			<apkname>at.gv.oe.app_5.7.1_revanced.apk</apkname>
-			<hash type="sha256">af32e61ffe49b8179ab05cfece8245765f4ac8ea3de7c0c43b6aead1acab030b</hash>
-			<size>57112154</size>
+			<hash type="sha256">b643b9c2ea39ef7f26b15cc23e78ea2c8620c855da8263f972802ac3b9dce496</hash>
+			<size>57124442</size>
 			<sdkver>31</sdkver>
 			<targetSdkVersion>37</targetSdkVersion>
 			<added>2026-12-22</added>
@@ -628,8 +628,8 @@ Patches applied:
 			<version>6.14.00</version>
 			<versioncode>5071459</versioncode>
 			<apkname>com.nis.app_6.14.00_revanced.apk</apkname>
-			<hash type="sha256">917e5b2e44ceb9c962c50a19e5306144163403a66158b472c64f3edebcc50eed</hash>
-			<size>44247157</size>
+			<hash type="sha256">6afe2b9d41e59fdb646cbbe39719381f0a65ee81428732b0dc3afb3744eeb875</hash>
+			<size>44255349</size>
 			<sdkver>24</sdkver>
 			<targetSdkVersion>36</targetSdkVersion>
 			<added>2026-12-22</added>
@@ -751,8 +751,8 @@ Patches applied:
 			<version>2.1.6.5</version>
 			<versioncode>500</versioncode>
 			<apkname>o.o.joey_2.1.6.5_revanced.apk</apkname>
-			<hash type="sha256">65eda3eb7323742f88d055b4df309c3633134c0e94995a311bc7bf47be99883a</hash>
-			<size>21328678</size>
+			<hash type="sha256">3ea35dd0df9cab2e23ec1ef77d37b642887c6e9af4af345807504674bb77608b</hash>
+			<size>21361446</size>
 			<sdkver>21</sdkver>
 			<targetSdkVersion>34</targetSdkVersion>
 			<added>2026-11-16</added>
@@ -800,8 +800,8 @@ Patches applied:
 			<version>16.0.13901.20210</version>
 			<versioncode>2002477787</versioncode>
 			<apkname>com.microsoft.office.officelens_16.0.13901.20210_revanced.apk</apkname>
-			<hash type="sha256">61bfdc41cfad9624d826723cb297f3d048f8a7bbd79c4002d4dd5a48358fce40</hash>
-			<size>56903516</size>
+			<hash type="sha256">f1266c1f2e67ffb965be21721e1b3e1af9a3425960b2bc2c373ba7d2a5f3cfd0</hash>
+			<size>56833826</size>
 			<sdkver>23</sdkver>
 			<targetSdkVersion>29</targetSdkVersion>
 			<added>2026-12-22</added>
@@ -837,7 +837,7 @@ Patches applied:
 			<version>2.337</version>
 			<versioncode>2026080101</versioncode>
 			<apkname>eu.faircode.netguard_2.337_revanced.apk</apkname>
-			<hash type="sha256">a4f3015a1655bb63102076d776d3c08e318ec32bbe3bf02ae095b9825408f0c1</hash>
+			<hash type="sha256">0bdb7478bced868ebcb12b8f6093c8d5e4053ffec86c8ae161941062da7fe67e</hash>
 			<size>3518268</size>
 			<sdkver>23</sdkver>
 			<targetSdkVersion>36</targetSdkVersion>
@@ -897,8 +897,8 @@ Patches applied:
 			<version>9.24.1</version>
 			<versioncode>200077</versioncode>
 			<apkname>nl.sanomamedia.android.nu_9.24.1_revanced.apk</apkname>
-			<hash type="sha256">7af1b8ee80abaf273e30f1218b096910cf78cf50a0bfb7f5fdfe0ab319c883d6</hash>
-			<size>37327355</size>
+			<hash type="sha256">8688cc40b9ddd1f4ffb77b510eb2fd716377581cf657486f405852b36bb2ca0a</hash>
+			<size>37315067</size>
 			<sdkver>21</sdkver>
 			<targetSdkVersion>29</targetSdkVersion>
 			<added>2026-12-22</added>
@@ -945,8 +945,8 @@ Patches applied:
 			<version>4.0.7.8</version>
 			<versioncode>407008</versioncode>
 			<apkname>com.nousguide.android.orftvthek_4.0.7.8_revanced.apk</apkname>
-			<hash type="sha256">be8d46de186abc4b08366c0b06aad38b79c0f40333020571bf5a6094f2306a0c</hash>
-			<size>20650866</size>
+			<hash type="sha256">9c661335bd839f1f46b0eea05753233e7df2c9c83206058e7eb6ec316cead32d</hash>
+			<size>20642674</size>
 			<sdkver>16</sdkver>
 			<targetSdkVersion>29</targetSdkVersion>
 			<added>2026-12-22</added>
@@ -982,8 +982,8 @@ Patches applied:
 			<version>2611.3</version>
 			<versioncode>27001758</versioncode>
 			<apkname>com.pandora.android_2611.3_revanced.apk</apkname>
-			<hash type="sha256">a4c4609295cc2feb63729ec1781628771dd8d9a4e1e68ed7ca2011d25e363f39</hash>
-			<size>81398669</size>
+			<hash type="sha256">c1a69b918156fe03ba20bebe6164cad18df3e037f989fd73e79a616d18a7173a</hash>
+			<size>81373975</size>
 			<sdkver>24</sdkver>
 			<targetSdkVersion>36</targetSdkVersion>
 			<added>2026-12-22</added>
@@ -1062,8 +1062,8 @@ Patches applied:
 			<version>4.2.3</version>
 			<versioncode>6000256</versioncode>
 			<apkname>com.microblink.photomath_4.2.3_revanced.apk</apkname>
-			<hash type="sha256">8c115587b82bfb69b91a38d6bada34d1fb5d5a87b5e6a02c46781761237eaf4e</hash>
-			<size>17596021</size>
+			<hash type="sha256">47235e6b87c3b9702f502abb96de53021eafe084c81c53e474e19e20a2add885</hash>
+			<size>17591925</size>
 			<sdkver>16</sdkver>
 			<targetSdkVersion>29</targetSdkVersion>
 			<added>2026-12-22</added>
@@ -1137,8 +1137,8 @@ Patches applied:
 			<version>4.15.0</version>
 			<versioncode>11782</versioncode>
 			<apkname>ch.protonmail.android_4.15.0_revanced.apk</apkname>
-			<hash type="sha256">b294c139667f4d512416a210cc05328372ccddcd59f54ae2d66502d551449c89</hash>
-			<size>85095573</size>
+			<hash type="sha256">4e85280a2ce65a48e2ae0b994df212c8cf6e06e5857b99b55363caba8b8fea73</hash>
+			<size>85091477</size>
 			<sdkver>28</sdkver>
 			<targetSdkVersion>34</targetSdkVersion>
 			<added>2026-12-22</added>
@@ -1174,8 +1174,8 @@ Patches applied:
 			<version>5.19.78.1</version>
 			<versioncode>605197801</versioncode>
 			<apkname>ch.protonvpn.android_5.19.78.1_revanced.apk</apkname>
-			<hash type="sha256">07e2342892174c8e02407dd96e150ce36eee04cc70a4bde3f7ec2b69138c144d</hash>
-			<size>65577054</size>
+			<hash type="sha256">a2820b04ab796a033f05edd42ffc4474582456555f0f0650d963b95b455646ca</hash>
+			<size>65544286</size>
 			<sdkver>25</sdkver>
 			<targetSdkVersion>36</targetSdkVersion>
 			<added>2026-12-22</added>
@@ -1301,8 +1301,8 @@ Patches applied:
 			<version>7.22.build132</version>
 			<versioncode>132</versioncode>
 			<apkname>com.rarlab.rar_7.22.build132_revanced.apk</apkname>
-			<hash type="sha256">f1634df937cc2fbcad94bd7989fc6590b3380e6cdba7a9161586af105f0e2bda</hash>
-			<size>7470938</size>
+			<hash type="sha256">5654ab6c05ee4f662b016a114b5f576d5a756e165679ad6760aeed655b53d698</hash>
+			<size>7466842</size>
 			<sdkver>21</sdkver>
 			<targetSdkVersion>36</targetSdkVersion>
 			<added>2026-12-22</added>
@@ -1403,8 +1403,8 @@ Patches applied:
 			<version>10.0.70</version>
 			<versioncode>583</versioncode>
 			<apkname>free.reddit.news_10.0.70_revanced.apk</apkname>
-			<hash type="sha256">e72695ede3b1cd8c4199338308db9d8a400e84eddad15788f4a48b0636d84326</hash>
-			<size>15966280</size>
+			<hash type="sha256">2e45f857ad0a198258a247de310018000303a55934c9c975f45b0c7333f8dfaa</hash>
+			<size>15982664</size>
 			<sdkver>21</sdkver>
 			<targetSdkVersion>31</targetSdkVersion>
 			<added>2026-12-22</added>
@@ -1599,8 +1599,8 @@ Patches applied:
 			<version>2.8.63</version>
 			<versioncode>200311</versioncode>
 			<apkname>pl.solidexplorer2_2.8.63_revanced.apk</apkname>
-			<hash type="sha256">1bac4d18d64990faa5a9c492115581e63e7d1322397ef1c2ba6982e31b4f007e</hash>
-			<size>23087470</size>
+			<hash type="sha256">6295414303cb6357680450ac75aad8bc4bc6faf861476c9a35b6fb4d1289f737</hash>
+			<size>23193966</size>
 			<sdkver>19</sdkver>
 			<targetSdkVersion>35</targetSdkVersion>
 			<added>2026-12-22</added>
@@ -1635,8 +1635,8 @@ Patches applied:
 			<version>8.4.90.722</version>
 			<versioncode>41685233</versioncode>
 			<apkname>com.spotify.music_8.4.90.722_revanced.apk</apkname>
-			<hash type="sha256">daef460fbad07fcecb3f0a8bbca5918d6296badd1e48b26ed2403641b10edefc</hash>
-			<size>5526444</size>
+			<hash type="sha256">b5f8c12cc37354a8603b462e68797976c7351d0893e6b29f75b084ff598a2599</hash>
+			<size>5522348</size>
 			<sdkver>25</sdkver>
 			<targetSdkVersion>27</targetSdkVersion>
 			<added>2026-12-22</added>
@@ -1676,8 +1676,8 @@ Patches applied:
 			<version>v23.06.30-13:39</version>
 			<versioncode>23033</versioncode>
 			<apkname>com.laurencedawson.reddit_sync_v23.06.30-13_39_revanced.apk</apkname>
-			<hash type="sha256">550c805950653f63c70e70133cdeb0fd7a478a0cfdca8ecb06e94ca879808c1f</hash>
-			<size>30253377</size>
+			<hash type="sha256">9d47be5ec8b7ba5ad40c3be26915daae953bb40392cb18db36fb83f0ad184bb9</hash>
+			<size>30204109</size>
 			<sdkver>23</sdkver>
 			<targetSdkVersion>33</targetSdkVersion>
 			<added>2026-11-16</added>
@@ -1774,8 +1774,8 @@ Patches applied:
 			<version>4.8.6</version>
 			<versioncode>4861</versioncode>
 			<apkname>com.ticktick.task_4.8.6_revanced.apk</apkname>
-			<hash type="sha256">44d122227ce7a3e351f9116ce6b55c19012bee6512290422ad62be739418cc1c</hash>
-			<size>17939240</size>
+			<hash type="sha256">64b889485791157e7c7131f35a6b7004158874fc2292e5141d71e3548ed0dee1</hash>
+			<size>17980200</size>
 			<sdkver>15</sdkver>
 			<targetSdkVersion>28</targetSdkVersion>
 			<added>2026-12-22</added>
@@ -1886,7 +1886,7 @@ Patches applied:
 			<version>11.4.2.14</version>
 			<versioncode>111040214</versioncode>
 			<apkname>com.tumblr_11.4.2.14_revanced.apk</apkname>
-			<hash type="sha256">0bd9e91b987b5e6db42644a0de3e91725496a339b23e2672874f92314671a38d</hash>
+			<hash type="sha256">1b9b80905437380b7347af2d2c3bc0a775f04936db752cd9b0adfdb77a9babcc</hash>
 			<size>20829417</size>
 			<sdkver>19</sdkver>
 			<targetSdkVersion>25</targetSdkVersion>
