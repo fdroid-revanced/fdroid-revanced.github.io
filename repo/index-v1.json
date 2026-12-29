@@ -1,6 +1,6 @@
 {
   "repo": {
-    "timestamp": 1798522427000,
+    "timestamp": 1798561509000,
     "version": 20002,
     "name": "ReVanced F-Droid",
     "icon": "icon.png",
@@ -761,13 +761,13 @@
         "features": [
           "android.hardware.camera"
         ],
-        "hash": "c5987a2254f8876da80a788082b52dd2b17d6ef8ac3e26a76ca29f2b70bd03ce",
+        "hash": "f789194b21c007a811e063b2425b84564a9da16c259b7e1d819a662082a70047",
         "hashType": "sha256",
         "minSdkVersion": 27,
         "packageName": "at.gv.bka.serviceportal.revanced",
         "sig": "5837ab34622f0917305f6d32bc00ab0a",
         "signer": "990aa515644a3f1528c122f2ce9ceb19f404912532394579ebedaea32c99cde9",
-        "size": 24793738,
+        "size": 24756932,
         "targetSdkVersion": 35,
         "uses-permission": [
           [
@@ -867,7 +867,7 @@
       {
         "added": 1794851741000,
         "apkName": "at.gv.bmf.bmf2go_4.0.7_revanced.apk",
-        "hash": "bed8cc7314d56feb1cf24edb38ad6b7fb1e64e8aa49c7a3573a69560467c3d35",
+        "hash": "4cc42c34d3ee7f9589b41e92da3de4c0259fb9dbde12419924f8785f1115e6f8",
         "hashType": "sha256",
         "minSdkVersion": 29,
         "nativecode": [
@@ -879,7 +879,7 @@
         "packageName": "at.gv.bmf.bmf2go.revanced",
         "sig": "5837ab34622f0917305f6d32bc00ab0a",
         "signer": "990aa515644a3f1528c122f2ce9ceb19f404912532394579ebedaea32c99cde9",
-        "size": 19892421,
+        "size": 19880133,
         "targetSdkVersion": 35,
         "uses-permission": [
           [
@@ -934,7 +934,7 @@
         "features": [
           "android.hardware.camera"
         ],
-        "hash": "9fd443af6cc73aa7c60ebd0085184c3924814c3c2412ff9496810ce8d90b100d",
+        "hash": "b039264095f6b436a8039fd6856a53692cdb99ac8f6aca02f60350985d87cfd8",
         "hashType": "sha256",
         "minSdkVersion": 31,
         "nativecode": [
@@ -946,7 +946,7 @@
         "packageName": "at.gv.oe.app.revanced",
         "sig": "5837ab34622f0917305f6d32bc00ab0a",
         "signer": "990aa515644a3f1528c122f2ce9ceb19f404912532394579ebedaea32c99cde9",
-        "size": 57173594,
+        "size": 57149018,
         "targetSdkVersion": 37,
         "uses-permission": [
           [
@@ -1699,7 +1699,7 @@
       {
         "added": 1797954015000,
         "apkName": "ch.protonmail.android_4.15.0_revanced.apk",
-        "hash": "56a4b240cfccc47dbd4bf768d7c1c7a0a3cc3946c32ff71f1c58e0801709f17d",
+        "hash": "b53ffdc3367b099dcfab479f6bd39e7bf4c96b89a4edb1db928211904c2ec3d7",
         "hashType": "sha256",
         "minSdkVersion": 28,
         "nativecode": [
@@ -1711,7 +1711,7 @@
         "packageName": "ch.protonmail.android.revanced",
         "sig": "5837ab34622f0917305f6d32bc00ab0a",
         "signer": "990aa515644a3f1528c122f2ce9ceb19f404912532394579ebedaea32c99cde9",
-        "size": 85099669,
+        "size": 85116053,
         "targetSdkVersion": 34,
         "uses-permission": [
           [
@@ -1787,7 +1787,7 @@
       {
         "added": 1797954020000,
         "apkName": "ch.protonvpn.android_5.19.78.1_revanced.apk",
-        "hash": "3801e9ce423610310569f6ffbebf034a9e5f40de2c74c1d0d3d664be9082ff1b",
+        "hash": "f32251dfe5adf5ec121abe1b21740f36ad4f55b1f599560c10c4134c8a42ed47",
         "hashType": "sha256",
         "minSdkVersion": 25,
         "nativecode": [
@@ -1802,7 +1802,7 @@
         "packageName": "ch.protonvpn.android.revanced",
         "sig": "5837ab34622f0917305f6d32bc00ab0a",
         "signer": "990aa515644a3f1528c122f2ce9ceb19f404912532394579ebedaea32c99cde9",
-        "size": 65540190,
+        "size": 65544286,
         "targetSdkVersion": 36,
         "uses-permission": [
           [
@@ -2084,7 +2084,7 @@
         "features": [
           "android.hardware.camera"
         ],
-        "hash": "61e8ac5820c7add84ca85119598ff8263fdc7c032191a00d86addb32241b7eb9",
+        "hash": "138088d327ee4cb1a53e5b98b491419aaba557b7cf38eb86f656e6adf43b9c30",
         "hashType": "sha256",
         "minSdkVersion": 28,
         "nativecode": [
@@ -2093,7 +2093,7 @@
         "packageName": "com.adobe.photoshopmix.revanced",
         "sig": "5837ab34622f0917305f6d32bc00ab0a",
         "signer": "990aa515644a3f1528c122f2ce9ceb19f404912532394579ebedaea32c99cde9",
-        "size": 53371844,
+        "size": 53416958,
         "targetSdkVersion": 30,
         "uses-permission": [
           [
@@ -2156,13 +2156,13 @@
         "features": [
           "android.hardware.camera"
         ],
-        "hash": "f0d1bf83eefb064fb3e5734d23ad786e67ccba21ecefa58d62e175397c59ed95",
+        "hash": "8411bb23393682561222fdcf2e75c91121a885b4bbb3e3ae6b71acb15c424763",
         "hashType": "sha256",
         "minSdkVersion": 31,
         "packageName": "com.amazon.mShop.android.shopping.revanced",
         "sig": "5837ab34622f0917305f6d32bc00ab0a",
         "signer": "990aa515644a3f1528c122f2ce9ceb19f404912532394579ebedaea32c99cde9",
-        "size": 71648436,
+        "size": 71701625,
         "targetSdkVersion": 36,
         "uses-permission": [
           [
@@ -2478,7 +2478,7 @@
       {
         "added": 1784501798000,
         "apkName": "com.andrewshu.android.reddit_5.6.22_revanced.apk",
-        "hash": "a7b46de59c36636e93eb52ee6bcd675264300213ae1570dbc4895c2f9479e87f",
+        "hash": "05e25083aeb239d31ac98d47bf7e0fbb320c65fba4b04060c325ddf735f8c365",
         "hashType": "sha256",
         "minSdkVersion": 21,
         "nativecode": [
@@ -2490,7 +2490,7 @@
         "packageName": "com.andrewshu.android.reddit.revanced",
         "sig": "5837ab34622f0917305f6d32bc00ab0a",
         "signer": "990aa515644a3f1528c122f2ce9ceb19f404912532394579ebedaea32c99cde9",
-        "size": 14165873,
+        "size": 14169969,
         "targetSdkVersion": 33,
         "uses-permission": [
           [
@@ -2582,7 +2582,7 @@
       {
         "added": 1784501799000,
         "apkName": "com.bandcamp.android_3.3.6_revanced.apk",
-        "hash": "1ae23a5fe159e094f64729f2a4129ac490d8798c4562f6787f5c5bbfdc8f19c3",
+        "hash": "e22e3380185afd6a013b1163360586763537db11f075e5521992e49c9c6b9c7e",
         "hashType": "sha256",
         "minSdkVersion": 24,
         "nativecode": [
@@ -2594,7 +2594,7 @@
         "packageName": "com.bandcamp.android.revanced",
         "sig": "5837ab34622f0917305f6d32bc00ab0a",
         "signer": "990aa515644a3f1528c122f2ce9ceb19f404912532394579ebedaea32c99cde9",
-        "size": 15090125,
+        "size": 15069645,
         "targetSdkVersion": 36,
         "uses-permission": [
           [
@@ -2682,7 +2682,7 @@
       {
         "added": 1797954023000,
         "apkName": "com.ebay.kleinanzeigen_11.7.0_revanced.apk",
-        "hash": "1001cb1c2fb85fb6d48a35302f882e4338d3b4495df5a4fdcb3b8d6492db6f8d",
+        "hash": "009dc8d1b3f168c277a088320896e5923b872b7cc106e20c9fc3df9ba60261f7",
         "hashType": "sha256",
         "minSdkVersion": 19,
         "nativecode": [
@@ -2694,7 +2694,7 @@
         "packageName": "com.ebay.kleinanzeigen.revanced",
         "sig": "5837ab34622f0917305f6d32bc00ab0a",
         "signer": "990aa515644a3f1528c122f2ce9ceb19f404912532394579ebedaea32c99cde9",
-        "size": 33091771,
+        "size": 33108155,
         "targetSdkVersion": 29,
         "uses-permission": [
           [
@@ -2825,7 +2825,7 @@
         "features": [
           "com.google.android.feature.PIXEL_2017_EXPERIENCE"
         ],
-        "hash": "bf9dca2f518cc95c439c7632542f5fad2bf5891a5f22984eeeb4062529a183da",
+        "hash": "6e999d6db2b2e284209b567c64c352441c4beb90ca07cdafd5c8fc494e8f1b80",
         "hashType": "sha256",
         "minSdkVersion": 29,
         "nativecode": [
@@ -3056,7 +3056,7 @@
       {
         "added": 1794851752000,
         "apkName": "com.laurencedawson.reddit_sync_v23.06.30-13_39_revanced.apk",
-        "hash": "63a3d1859a15841158b1c71f4947b4f6de49c2f3dfaf0f02417c79f925692c88",
+        "hash": "49757638f40200ae1130a5fa734aedc822b5a9ae4e4c54e72bf92d59762cf087",
         "hashType": "sha256",
         "minSdkVersion": 23,
         "nativecode": [
@@ -3065,7 +3065,7 @@
         "packageName": "com.laurencedawson.reddit_sync.revanced",
         "sig": "5837ab34622f0917305f6d32bc00ab0a",
         "signer": "990aa515644a3f1528c122f2ce9ceb19f404912532394579ebedaea32c99cde9",
-        "size": 30212301,
+        "size": 30224647,
         "targetSdkVersion": 33,
         "uses-permission": [
           [
@@ -3221,7 +3221,7 @@
           "android.hardware.camera",
           "android.hardware.camera.autofocus"
         ],
-        "hash": "29547fa8d11f190f81f82710e285657073b34fe1876e240ea9d81913778ae954",
+        "hash": "317df2f507057103b52fdf5601a1bb983738ffb78a1650957f4f98eb9d2015fc",
         "hashType": "sha256",
         "minSdkVersion": 16,
         "nativecode": [
@@ -3230,7 +3230,7 @@
         "packageName": "com.microblink.photomath.revanced",
         "sig": "5837ab34622f0917305f6d32bc00ab0a",
         "signer": "990aa515644a3f1528c122f2ce9ceb19f404912532394579ebedaea32c99cde9",
-        "size": 17612405,
+        "size": 17591925,
         "targetSdkVersion": 29,
         "uses-permission": [
           [
@@ -3383,7 +3383,7 @@
         "features": [
           "android.hardware.camera"
         ],
-        "hash": "1448afb3c3d795a41d35d1ab758119ef6b1bc4418c07e05b7cb33bbb9027eae8",
+        "hash": "a826a10373c598c12206bed1770058b30d3c67464188ebd941615985a902b29f",
         "hashType": "sha256",
         "minSdkVersion": 23,
         "nativecode": [
@@ -3392,7 +3392,7 @@
         "packageName": "com.microsoft.office.officelens.revanced",
         "sig": "5837ab34622f0917305f6d32bc00ab0a",
         "signer": "990aa515644a3f1528c122f2ce9ceb19f404912532394579ebedaea32c99cde9",
-        "size": 56825576,
+        "size": 56850152,
         "targetSdkVersion": 29,
         "uses-permission": [
           [
@@ -3456,13 +3456,13 @@
       {
         "added": 1797954035000,
         "apkName": "com.mobilefootie.wc2010_153.10198.20221007_revanced.apk",
-        "hash": "68f513003de929c4a25d9cd3d581d5228331666d0d101b02dc2763a22909cd09",
+        "hash": "db91d9d5b4ff5554c5c4df17e3d9aa16e395182f1d76bf2f27b836fd6c20be8f",
         "hashType": "sha256",
         "minSdkVersion": 21,
         "packageName": "com.mobilefootie.wc2010.revanced",
         "sig": "5837ab34622f0917305f6d32bc00ab0a",
         "signer": "990aa515644a3f1528c122f2ce9ceb19f404912532394579ebedaea32c99cde9",
-        "size": 21905405,
+        "size": 21909501,
         "targetSdkVersion": 33,
         "uses-permission": [
           [
@@ -3530,7 +3530,7 @@
       {
         "added": 1794851757000,
         "apkName": "com.myprog.hexedit_2.8.5_revanced.apk",
-        "hash": "f736c85524df8b86d4a0dcec99104523b22d6194d594767e0183a757e7edce66",
+        "hash": "d90bd084c5056c91ed2051cb1390cad0ff8be818ef01ee255d678b6571474017",
         "hashType": "sha256",
         "minSdkVersion": 18,
         "nativecode": [
@@ -3684,7 +3684,7 @@
       {
         "added": 1797954042000,
         "apkName": "com.nis.app_6.14.00_revanced.apk",
-        "hash": "2e3abcee235e0590fb5d69c8b302cc2e1290112ae14bfb359b3a592056af0b05",
+        "hash": "8461870af3c55a78f90d94e9141ccf4a41daa5d0d5a3e50f0eb66519eed7a7f9",
         "hashType": "sha256",
         "minSdkVersion": 24,
         "nativecode": [
@@ -3693,7 +3693,7 @@
         "packageName": "com.nis.app.revanced",
         "sig": "5837ab34622f0917305f6d32bc00ab0a",
         "signer": "990aa515644a3f1528c122f2ce9ceb19f404912532394579ebedaea32c99cde9",
-        "size": 44234869,
+        "size": 44284021,
         "targetSdkVersion": 36,
         "uses-permission": [
           [
@@ -4456,7 +4456,7 @@
       {
         "added": 1797954043000,
         "apkName": "com.nousguide.android.orftvthek_4.0.7.8_revanced.apk",
-        "hash": "28764b65f79d6f32aab41878770269dbf158e60a08fc0b9095fb424cd16e879b",
+        "hash": "2d7667ed4f968ce4f1f95fb4e10e6d0a1580927c110df6436b2fb75920d0a706",
         "hashType": "sha256",
         "minSdkVersion": 16,
         "nativecode": [
@@ -4471,7 +4471,7 @@
         "packageName": "com.nousguide.android.orftvthek.revanced",
         "sig": "5837ab34622f0917305f6d32bc00ab0a",
         "signer": "990aa515644a3f1528c122f2ce9ceb19f404912532394579ebedaea32c99cde9",
-        "size": 20642674,
+        "size": 20646770,
         "targetSdkVersion": 29,
         "uses-permission": [
           [
@@ -4495,13 +4495,13 @@
       {
         "added": 1784501801000,
         "apkName": "com.onelouder.baconreader_6.1.4_revanced.apk",
-        "hash": "ed30b26e61a0f65056eac9b9d31bd189a1bad068409251d86882a6f38cd25ef5",
+        "hash": "a222f84cae76b8406cbf740e87a9281d7eec889f251cf0532e51bc63092cc473",
         "hashType": "sha256",
         "minSdkVersion": 22,
         "packageName": "com.onelouder.baconreader.revanced",
         "sig": "5837ab34622f0917305f6d32bc00ab0a",
         "signer": "990aa515644a3f1528c122f2ce9ceb19f404912532394579ebedaea32c99cde9",
-        "size": 20924265,
+        "size": 20965225,
         "targetSdkVersion": 31,
         "uses-permission": [
           [
@@ -4573,7 +4573,7 @@
       {
         "added": 1797954049000,
         "apkName": "com.pandora.android_2611.3_revanced.apk",
-        "hash": "e4ed290b75ec33bee6ea65698da80871103d83fabfdaee1ad0a658b54da9f2d3",
+        "hash": "6fb859a421259dc850a0fd09d43671d0b147de421fc5fa5d142c26cc50d2856b",
         "hashType": "sha256",
         "minSdkVersion": 24,
         "nativecode": [
@@ -4585,7 +4585,7 @@
         "packageName": "com.pandora.android.revanced",
         "sig": "5837ab34622f0917305f6d32bc00ab0a",
         "signer": "990aa515644a3f1528c122f2ce9ceb19f404912532394579ebedaea32c99cde9",
-        "size": 81439570,
+        "size": 81476493,
         "targetSdkVersion": 36,
         "uses-permission": [
           [
@@ -5075,7 +5075,7 @@
       {
         "added": 1797954049000,
         "apkName": "com.rarlab.rar_7.22.build132_revanced.apk",
-        "hash": "2ffddec5d1e215af3525e4e0824b1f7ba103ac66662a7e1f621147854e0481ed",
+        "hash": "564d11132b7efff60e875a57a0f4cc059adc3080c3adf96933a0854e72d8b87a",
         "hashType": "sha256",
         "minSdkVersion": 21,
         "nativecode": [
@@ -5087,7 +5087,7 @@
         "packageName": "com.rarlab.rar.revanced",
         "sig": "5837ab34622f0917305f6d32bc00ab0a",
         "signer": "990aa515644a3f1528c122f2ce9ceb19f404912532394579ebedaea32c99cde9",
-        "size": 7470938,
+        "size": 7466842,
         "targetSdkVersion": 36,
         "uses-permission": [
           [
@@ -5232,7 +5232,7 @@
       {
         "added": 1797954052000,
         "apkName": "com.rubenmayayo.reddit_1.12.1_revanced.apk",
-        "hash": "b76615d5ca12cdc01df56c157439892077a115870f3cc3fe3da0e66fec885cfd",
+        "hash": "24d31356d3342c1017fb6cdffe5b99574a405eb1306f10cdc2b83eea63b98e9a",
         "hashType": "sha256",
         "minSdkVersion": 21,
         "nativecode": [
@@ -5247,7 +5247,7 @@
         "packageName": "com.rubenmayayo.reddit.revanced",
         "sig": "5837ab34622f0917305f6d32bc00ab0a",
         "signer": "990aa515644a3f1528c122f2ce9ceb19f404912532394579ebedaea32c99cde9",
-        "size": 16121901,
+        "size": 16101421,
         "targetSdkVersion": 29,
         "uses-permission": [
           [
@@ -5598,7 +5598,7 @@
         "features": [
           "android.hardware.type.watch"
         ],
-        "hash": "5d4392132c988cafda3818e6b04a003611ddb73c09ed811889d5d3569a060cb2",
+        "hash": "52c28326ccfe9246eace7bdd82a24215aa6b18a7dd74336589d22ff1ac42b8d2",
         "hashType": "sha256",
         "minSdkVersion": 25,
         "nativecode": [
@@ -5607,7 +5607,7 @@
         "packageName": "com.spotify.music.revanced",
         "sig": "5837ab34622f0917305f6d32bc00ab0a",
         "signer": "990aa515644a3f1528c122f2ce9ceb19f404912532394579ebedaea32c99cde9",
-        "size": 5518252,
+        "size": 5522348,
         "targetSdkVersion": 27,
         "uses-permission": [
           [
@@ -5649,7 +5649,7 @@
       {
         "added": 1797954054000,
         "apkName": "com.ticktick.task_4.8.6_revanced.apk",
-        "hash": "7078e2a6a9dce4c5bcb53d46715492d10353c5872beeab2ce193e912d77caa8c",
+        "hash": "eca59a369ff9d63b8c458c7dbbe8f1a3abcb3fee4e768bd5804c10f54898d933",
         "hashType": "sha256",
         "minSdkVersion": 15,
         "nativecode": [
@@ -5661,7 +5661,7 @@
         "packageName": "com.ticktick.task.revanced",
         "sig": "5837ab34622f0917305f6d32bc00ab0a",
         "signer": "990aa515644a3f1528c122f2ce9ceb19f404912532394579ebedaea32c99cde9",
-        "size": 17943336,
+        "size": 17984296,
         "targetSdkVersion": 28,
         "uses-permission": [
           [
@@ -6054,7 +6054,7 @@
       {
         "added": 1797954056000,
         "apkName": "com.tumblr_11.4.2.14_revanced.apk",
-        "hash": "87f59dd90e528a3af1d31020cb853302653a5719822dcb833d4273e7411b5c0f",
+        "hash": "bfb88480b41c3e3603109d4793093401191ae8a7257f186842e34b2b544fd8a0",
         "hashType": "sha256",
         "minSdkVersion": 19,
         "nativecode": [
@@ -6064,7 +6064,7 @@
         "packageName": "com.tumblr.revanced",
         "sig": "5837ab34622f0917305f6d32bc00ab0a",
         "signer": "990aa515644a3f1528c122f2ce9ceb19f404912532394579ebedaea32c99cde9",
-        "size": 20804841,
+        "size": 20845859,
         "targetSdkVersion": 25,
         "uses-permission": [
           [
@@ -6224,7 +6224,7 @@
       {
         "added": 1797954057000,
         "apkName": "de.gmx.mobile.android.mail_9.19.0_revanced.apk",
-        "hash": "f7457a4ce8eeec6fd6e5bdb343ee1c2489599a3da0c8d2b4aea058ba59ed3a9f",
+        "hash": "daab7bf69d0e331548ec2f72ff4e814ddf080560220b12716f5c198d9fdf2ffd",
         "hashType": "sha256",
         "minSdkVersion": 28,
         "nativecode": [
@@ -6233,7 +6233,7 @@
         "packageName": "de.gmx.mobile.android.mail.revanced",
         "sig": "5837ab34622f0917305f6d32bc00ab0a",
         "signer": "990aa515644a3f1528c122f2ce9ceb19f404912532394579ebedaea32c99cde9",
-        "size": 62631003,
+        "size": 62659616,
         "targetSdkVersion": 36,
         "uses-permission": [
           [
@@ -6458,13 +6458,13 @@
           "android.hardware.camera",
           "android.hardware.camera.autofocus"
         ],
-        "hash": "865de12e8627a6f5ee7c089c53273b3fbd0cde292a6f77f4376ceb01c41ab250",
+        "hash": "ed7bb1f5f4f085453a2cb3f3c9132f364063333ce225d26e47eb658647c96c63",
         "hashType": "sha256",
         "minSdkVersion": 24,
         "packageName": "de.tudortmund.app.revanced",
         "sig": "5837ab34622f0917305f6d32bc00ab0a",
         "signer": "990aa515644a3f1528c122f2ce9ceb19f404912532394579ebedaea32c99cde9",
-        "size": 18729556,
+        "size": 18741844,
         "targetSdkVersion": 36,
         "uses-permission": [
           [
@@ -6625,7 +6625,7 @@
       {
         "added": 1794851771000,
         "apkName": "eu.faircode.netguard_2.337_revanced.apk",
-        "hash": "63985707f6bc286655eb1986f4abf709c90d1f4ff2a2a9e84a80d27117c4791c",
+        "hash": "46cc0de42fea91a5825ff6e55afd07fae133051f1a985e53b5f820ebe20243e5",
         "hashType": "sha256",
         "minSdkVersion": 23,
         "nativecode": [
@@ -6857,7 +6857,7 @@
       {
         "added": 1797954060000,
         "apkName": "free.reddit.news_10.0.70_revanced.apk",
-        "hash": "d8660b94b654b27723f2cdac78c534d65f356cadb6814417fdb10c463fb89873",
+        "hash": "abdbfd19071ee84def5e9c58dcd0da623c7b2eadc7b91cde9e15b9f1ce479bba",
         "hashType": "sha256",
         "minSdkVersion": 21,
         "nativecode": [
@@ -6869,7 +6869,7 @@
         "packageName": "free.reddit.news.revanced",
         "sig": "5837ab34622f0917305f6d32bc00ab0a",
         "signer": "990aa515644a3f1528c122f2ce9ceb19f404912532394579ebedaea32c99cde9",
-        "size": 15974472,
+        "size": 15966280,
         "targetSdkVersion": 31,
         "uses-permission": [
           [
@@ -6929,13 +6929,13 @@
       {
         "added": 1794851772000,
         "apkName": "io.syncapps.lemmy_sync_v24.03.26-14_56_revanced.apk",
-        "hash": "789692e6b25119099fe3d3760a38f7ae9b970b0a4ab73e4c98de8c645ea8cfb5",
+        "hash": "aa57b1cadbe1a16cece8dcadacf35e6988b6e37aa593e919f413982932928719",
         "hashType": "sha256",
         "minSdkVersion": 26,
         "packageName": "io.syncapps.lemmy_sync.revanced",
         "sig": "5837ab34622f0917305f6d32bc00ab0a",
         "signer": "990aa515644a3f1528c122f2ce9ceb19f404912532394579ebedaea32c99cde9",
-        "size": 14596765,
+        "size": 14608995,
         "targetSdkVersion": 34,
         "uses-permission": [
           [
@@ -7136,13 +7136,13 @@
       {
         "added": 1794851774000,
         "apkName": "me.ccrama.redditslide_6.7.1_revanced.apk",
-        "hash": "da42380e4748975aa4ad57988daf3ed0a615786ca806f4d85527fea5b2ed37c1",
+        "hash": "ea566284cd5343285013b14ede7ddd5822ec340189bae84fc27d4f941239d5f9",
         "hashType": "sha256",
         "minSdkVersion": 16,
         "packageName": "me.ccrama.redditslide.revanced",
         "sig": "5837ab34622f0917305f6d32bc00ab0a",
         "signer": "990aa515644a3f1528c122f2ce9ceb19f404912532394579ebedaea32c99cde9",
-        "size": 14204906,
+        "size": 14122986,
         "targetSdkVersion": 29,
         "uses-permission": [
           [
@@ -7794,13 +7794,13 @@
       {
         "added": 1794851779000,
         "apkName": "ml.docilealligator.infinityforreddit_7.4.1_revanced.apk",
-        "hash": "98af7d846a69eb72c6bbdebd483e81c8ce703edae8a510aec8beb03e264cc796",
+        "hash": "0e9f16cc9dc8599cb69c3faf001638f26f810d6a3685f1fb847bc7ba9d24ad6a",
         "hashType": "sha256",
         "minSdkVersion": 21,
         "packageName": "ml.docilealligator.infinityforreddit.revanced",
         "sig": "5837ab34622f0917305f6d32bc00ab0a",
         "signer": "990aa515644a3f1528c122f2ce9ceb19f404912532394579ebedaea32c99cde9",
-        "size": 12810290,
+        "size": 12814386,
         "targetSdkVersion": 34,
         "uses-permission": [
           [
@@ -7878,13 +7878,13 @@
       {
         "added": 1794851783000,
         "apkName": "net.binarymode.android.irplus_1.10_revanced.apk",
-        "hash": "32616cd1ce5719011655417068c51b73f05820ebcc7ab745861b2f45d6c2de48",
+        "hash": "f2bd07fd78291710376510766c27b838a9b324edacb03712b6928f5983b00aef",
         "hashType": "sha256",
         "minSdkVersion": 16,
         "packageName": "net.binarymode.android.irplus.revanced",
         "sig": "5837ab34622f0917305f6d32bc00ab0a",
         "signer": "990aa515644a3f1528c122f2ce9ceb19f404912532394579ebedaea32c99cde9",
-        "size": 9026695,
+        "size": 9063559,
         "targetSdkVersion": 34,
         "uses-permission": [
           [
@@ -8060,7 +8060,7 @@
       {
         "added": 1797954075000,
         "apkName": "nl.sanomamedia.android.nu_9.24.1_revanced.apk",
-        "hash": "9e4eb73f11d370195e2c23672bc33642005b60108520b5fd45a28a826ca5e12c",
+        "hash": "02b880ff8434c747f7f504c558fcd7329d310a09309e19c794ccd40bdd826f2f",
         "hashType": "sha256",
         "minSdkVersion": 21,
         "nativecode": [
@@ -8075,7 +8075,7 @@
         "packageName": "nl.sanomamedia.android.nu.revanced",
         "sig": "5837ab34622f0917305f6d32bc00ab0a",
         "signer": "990aa515644a3f1528c122f2ce9ceb19f404912532394579ebedaea32c99cde9",
-        "size": 37323259,
+        "size": 37310971,
         "targetSdkVersion": 29,
         "uses-permission": [
           [
@@ -8143,7 +8143,7 @@
       {
         "added": 1794851784000,
         "apkName": "o.o.joey_2.1.6.5_revanced.apk",
-        "hash": "b119737f455cced98dbfa5baea41f4e65145ce094624f159c58ae874f3a5a39e",
+        "hash": "df0b25fa5d12e50e60c564df4bd779048341696712408e9d4822f376528c1983",
         "hashType": "sha256",
         "minSdkVersion": 21,
         "nativecode": [
@@ -8155,7 +8155,7 @@
         "packageName": "o.o.joey.revanced",
         "sig": "5837ab34622f0917305f6d32bc00ab0a",
         "signer": "990aa515644a3f1528c122f2ce9ceb19f404912532394579ebedaea32c99cde9",
-        "size": 21398310,
+        "size": 21390118,
         "targetSdkVersion": 34,
         "uses-permission": [
           [
@@ -8383,7 +8383,7 @@
       {
         "added": 1797954078000,
         "apkName": "pl.solidexplorer2_2.8.63_revanced.apk",
-        "hash": "443c1973301d7c3148ad8fbb28c7bcb6913ac3d993dd575547d52fd19842710c",
+        "hash": "3ddb188ed92252ea846eb7b0743cad872772bba13f4ebdf1ae4e97e87bab70f8",
         "hashType": "sha256",
         "minSdkVersion": 19,
         "nativecode": [
@@ -8392,7 +8392,7 @@
         "packageName": "pl.solidexplorer2.revanced",
         "sig": "5837ab34622f0917305f6d32bc00ab0a",
         "signer": "990aa515644a3f1528c122f2ce9ceb19f404912532394579ebedaea32c99cde9",
-        "size": 23136622,
+        "size": 23124334,
         "targetSdkVersion": 35,
         "uses-permission": [
           [
@@ -8536,13 +8536,13 @@
       {
         "added": 1794851786000,
         "apkName": "reddit.news_13.1.09_revanced.apk",
-        "hash": "ae0b48af8a50e9c74d9db9b280918b32219440405f25459186ab040b8a5bcbd6",
+        "hash": "6d44416da9277f4a00ff82a2fc16bd343569373e4116fbb892e4095cf646a2d4",
         "hashType": "sha256",
         "minSdkVersion": 29,
         "packageName": "reddit.news.revanced",
         "sig": "5837ab34622f0917305f6d32bc00ab0a",
         "signer": "990aa515644a3f1528c122f2ce9ceb19f404912532394579ebedaea32c99cde9",
-        "size": 18069205,
+        "size": 18056917,
         "targetSdkVersion": 35,
         "uses-permission": [
           [
