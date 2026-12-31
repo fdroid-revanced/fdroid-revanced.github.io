@@ -14,7 +14,7 @@
       }
     },
     "address": "https://fdroid-revanced.github.io/repo",
-    "timestamp": 1798692104000,
+    "timestamp": 1798733375000,
     "categories": {
       "Multimedia": {
         "name": {
@@ -245,12 +245,12 @@
         "preferredSigner": "990aa515644a3f1528c122f2ce9ceb19f404912532394579ebedaea32c99cde9"
       },
       "versions": {
-        "2ccb023513d2672f2b490b074073cba26b9d1f2ab0b205630012b72f6687229b": {
+        "e9fe073b58e1fccc88156a9b8a36e384789f713dfcc4f54ef405f70b2cbfb80e": {
           "added": 1797954011000,
           "file": {
             "name": "/at.gv.oe.app_5.7.1_revanced.apk",
-            "sha256": "2ccb023513d2672f2b490b074073cba26b9d1f2ab0b205630012b72f6687229b",
-            "size": 57124442
+            "sha256": "e9fe073b58e1fccc88156a9b8a36e384789f713dfcc4f54ef405f70b2cbfb80e",
+            "size": 57116250
           },
           "manifest": {
             "nativecode": [
@@ -967,12 +967,12 @@
         "preferredSigner": "990aa515644a3f1528c122f2ce9ceb19f404912532394579ebedaea32c99cde9"
       },
       "versions": {
-        "d8e041c3e4cee7ecfad7e94a125607dcd6319f941de98cc4fba2f932edd46cf8": {
+        "232d60c180e5dbe1923a841e6fe6ac9a4eaaecac357e5650869322b29a46bc37": {
           "added": 1797954015000,
           "file": {
             "name": "/ch.protonmail.android_4.15.0_revanced.apk",
-            "sha256": "d8e041c3e4cee7ecfad7e94a125607dcd6319f941de98cc4fba2f932edd46cf8",
-            "size": 85107861
+            "sha256": "232d60c180e5dbe1923a841e6fe6ac9a4eaaecac357e5650869322b29a46bc37",
+            "size": 85103765
           },
           "manifest": {
             "nativecode": [
@@ -1070,12 +1070,12 @@
         "preferredSigner": "990aa515644a3f1528c122f2ce9ceb19f404912532394579ebedaea32c99cde9"
       },
       "versions": {
-        "0a0546604ff28a409cb6ea544aff2dbfdf8f4bbdddc0e5e79c2d950394f1c695": {
+        "fc17c651a50d1e159ef659e223982da676bde085ad68f48853c44868396eac46": {
           "added": 1797954020000,
           "file": {
             "name": "/ch.protonvpn.android_5.19.78.1_revanced.apk",
-            "sha256": "0a0546604ff28a409cb6ea544aff2dbfdf8f4bbdddc0e5e79c2d950394f1c695",
-            "size": 65495134
+            "sha256": "fc17c651a50d1e159ef659e223982da676bde085ad68f48853c44868396eac46",
+            "size": 65523806
           },
           "manifest": {
             "nativecode": [
@@ -1861,11 +1861,11 @@
         "preferredSigner": "990aa515644a3f1528c122f2ce9ceb19f404912532394579ebedaea32c99cde9"
       },
       "versions": {
-        "d8285509dfc902ba6212dea2d387451952671fc1e7d26219fad9f7941f21af43": {
+        "884b5579b19b91d05c08dc37fd5520f2a165bdd90738b11409bb7f55ec44eaac": {
           "added": 1784501799000,
           "file": {
             "name": "/com.bandcamp.android_3.3.6_revanced.apk",
-            "sha256": "d8285509dfc902ba6212dea2d387451952671fc1e7d26219fad9f7941f21af43",
+            "sha256": "884b5579b19b91d05c08dc37fd5520f2a165bdd90738b11409bb7f55ec44eaac",
             "size": 15065549
           },
           "manifest": {
@@ -1974,12 +1974,12 @@
         "preferredSigner": "990aa515644a3f1528c122f2ce9ceb19f404912532394579ebedaea32c99cde9"
       },
       "versions": {
-        "d18e74c1bd14736d68c8b4ca405bf57c788cc0ad021996c9da5393189a114614": {
+        "f5782f5a276e378f9845a98fc1b1965c7beba6d01fb73bfbfa0bc541ad3809cd": {
           "added": 1797954023000,
           "file": {
             "name": "/com.ebay.kleinanzeigen_11.7.0_revanced.apk",
-            "sha256": "d18e74c1bd14736d68c8b4ca405bf57c788cc0ad021996c9da5393189a114614",
-            "size": 33071233
+            "sha256": "f5782f5a276e378f9845a98fc1b1965c7beba6d01fb73bfbfa0bc541ad3809cd",
+            "size": 33067137
           },
           "manifest": {
             "nativecode": [
@@ -2341,12 +2341,12 @@
         "preferredSigner": "990aa515644a3f1528c122f2ce9ceb19f404912532394579ebedaea32c99cde9"
       },
       "versions": {
-        "553482945858e88994f2c20b3990454da961180ad0a0feaa8637e9c3bee289cc": {
+        "75a602a6162f527ec3829a244aa658535394a88c106eb80fd8881fc8b9de06a9": {
           "added": 1794851752000,
           "file": {
             "name": "/com.laurencedawson.reddit_sync_v23.06.30-13_39_revanced.apk",
-            "sha256": "553482945858e88994f2c20b3990454da961180ad0a0feaa8637e9c3bee289cc",
-            "size": 30220551
+            "sha256": "75a602a6162f527ec3829a244aa658535394a88c106eb80fd8881fc8b9de06a9",
+            "size": 30216397
           },
           "manifest": {
             "nativecode": [
@@ -2514,12 +2514,12 @@
             ]
           }
         },
-        "f01adaec101c7745b61f46ab5d9488a14ba3e289fe416baa81ead2b5321272e2": {
+        "4790cc1ac5ec0d4ee26e76f4a1df2e94729b8778f423b5fc8ceeba9e5ff16bdb": {
           "added": 1797954026000,
           "file": {
             "name": "/com.microblink.photomath_4.2.3_revanced.apk",
-            "sha256": "f01adaec101c7745b61f46ab5d9488a14ba3e289fe416baa81ead2b5321272e2",
-            "size": 17604213
+            "sha256": "4790cc1ac5ec0d4ee26e76f4a1df2e94729b8778f423b5fc8ceeba9e5ff16bdb",
+            "size": 17591925
           },
           "manifest": {
             "nativecode": [
@@ -2692,12 +2692,12 @@
             ]
           }
         },
-        "32ed86aec8f8a90dbe7d41864c7b52ce81df667688b50aba24a5f594b40e5538": {
+        "4315db224d1c7318f66e25d126d39a4fe75b08bff5665cdf1331c81037fcaa22": {
           "added": 1797954029000,
           "file": {
             "name": "/com.microsoft.office.officelens_16.0.13901.20210_revanced.apk",
-            "sha256": "32ed86aec8f8a90dbe7d41864c7b52ce81df667688b50aba24a5f594b40e5538",
-            "size": 56866594
+            "sha256": "4315db224d1c7318f66e25d126d39a4fe75b08bff5665cdf1331c81037fcaa22",
+            "size": 56837864
           },
           "manifest": {
             "nativecode": [
@@ -2788,12 +2788,12 @@
         "preferredSigner": "990aa515644a3f1528c122f2ce9ceb19f404912532394579ebedaea32c99cde9"
       },
       "versions": {
-        "5a8c9ca6a4888169246146237391b80846d5134ca8df9aa0e18f949025657702": {
+        "9261a5407a6e9cccf4a3e9ad57f94c7721f6d9a6c9b46d99d466d2c05f2f4820": {
           "added": 1797954035000,
           "file": {
             "name": "/com.mobilefootie.wc2010_153.10198.20221007_revanced.apk",
-            "sha256": "5a8c9ca6a4888169246146237391b80846d5134ca8df9aa0e18f949025657702",
-            "size": 21934077
+            "sha256": "9261a5407a6e9cccf4a3e9ad57f94c7721f6d9a6c9b46d99d466d2c05f2f4820",
+            "size": 21884925
           },
           "manifest": {
             "versionName": "153.10198.20221007",
@@ -2881,11 +2881,11 @@
         "preferredSigner": "990aa515644a3f1528c122f2ce9ceb19f404912532394579ebedaea32c99cde9"
       },
       "versions": {
-        "f0f4d348198d2f6ecd832c82542dcd97313825add6514d96892a1675e88e4f34": {
+        "45914ba5c5b264f1218a65e104ea05033df78271cdea2e07e2c178da0f115009": {
           "added": 1794851757000,
           "file": {
             "name": "/com.myprog.hexedit_2.8.5_revanced.apk",
-            "sha256": "f0f4d348198d2f6ecd832c82542dcd97313825add6514d96892a1675e88e4f34",
+            "sha256": "45914ba5c5b264f1218a65e104ea05033df78271cdea2e07e2c178da0f115009",
             "size": 4073509
           },
           "manifest": {
@@ -3046,12 +3046,12 @@
             ]
           }
         },
-        "832fba6970343beb11214c48772eaf3a5bc83ad9342a8c4b161b2a82ccd81e32": {
+        "3eee3d42d3f92c25f23ee00c1082cc4f1c8201c22647d2d4b7cc7650fca85b4a": {
           "added": 1797954042000,
           "file": {
             "name": "/com.nis.app_6.14.00_revanced.apk",
-            "sha256": "832fba6970343beb11214c48772eaf3a5bc83ad9342a8c4b161b2a82ccd81e32",
-            "size": 44661053
+            "sha256": "3eee3d42d3f92c25f23ee00c1082cc4f1c8201c22647d2d4b7cc7650fca85b4a",
+            "size": 44685629
           },
           "manifest": {
             "nativecode": [
@@ -3722,12 +3722,12 @@
             ]
           }
         },
-        "0c02b37454825b0594106810cfc5522877aa7c9f144fcfdad2abe51626c8ea2f": {
+        "601bee016e3bcf9fbb543048860388c04ab30b68d2a79a2cc231182d9e408c5c": {
           "added": 1797954043000,
           "file": {
             "name": "/com.nousguide.android.orftvthek_4.0.7.8_revanced.apk",
-            "sha256": "0c02b37454825b0594106810cfc5522877aa7c9f144fcfdad2abe51626c8ea2f",
-            "size": 20654962
+            "sha256": "601bee016e3bcf9fbb543048860388c04ab30b68d2a79a2cc231182d9e408c5c",
+            "size": 20650866
           },
           "manifest": {
             "nativecode": [
@@ -3886,12 +3886,12 @@
         "preferredSigner": "990aa515644a3f1528c122f2ce9ceb19f404912532394579ebedaea32c99cde9"
       },
       "versions": {
-        "f46345091b1f3ae0f1b1b03319810bbd86c2a12b157d79055e67ac063930e0d4": {
+        "f46ccc79d1896af24b41b03fa623bc2731e7fc14407d04e7bd5c762ece831020": {
           "added": 1797954049000,
           "file": {
             "name": "/com.pandora.android_2611.3_revanced.apk",
-            "sha256": "f46345091b1f3ae0f1b1b03319810bbd86c2a12b157d79055e67ac063930e0d4",
-            "size": 81414994
+            "sha256": "f46ccc79d1896af24b41b03fa623bc2731e7fc14407d04e7bd5c762ece831020",
+            "size": 81316690
           },
           "manifest": {
             "nativecode": [
@@ -4343,12 +4343,12 @@
             ]
           }
         },
-        "45a9730d72ae3e34c8c0840367a1d8a068c3d498692b883d7a28616a898febfc": {
+        "7f093ed3f639c52b799d549b8e3393c0255a4c44708df1b430a338e3b5d1a989": {
           "added": 1797954049000,
           "file": {
             "name": "/com.rarlab.rar_7.22.build132_revanced.apk",
-            "sha256": "45a9730d72ae3e34c8c0840367a1d8a068c3d498692b883d7a28616a898febfc",
-            "size": 7466842
+            "sha256": "7f093ed3f639c52b799d549b8e3393c0255a4c44708df1b430a338e3b5d1a989",
+            "size": 7462746
           },
           "manifest": {
             "nativecode": [
@@ -4513,12 +4513,12 @@
             ]
           }
         },
-        "15d2c2cb44ed07ceda817ae0c6964d3ec8ac7c5ef7a8d0a0b80bdf8b6b52b15e": {
+        "66457b6b2cb4a2ab0ad0b7a991d388f74ccc85c941c3ae84369a8d0328ae562b": {
           "added": 1797954052000,
           "file": {
             "name": "/com.rubenmayayo.reddit_1.12.1_revanced.apk",
-            "sha256": "15d2c2cb44ed07ceda817ae0c6964d3ec8ac7c5ef7a8d0a0b80bdf8b6b52b15e",
-            "size": 16134189
+            "sha256": "66457b6b2cb4a2ab0ad0b7a991d388f74ccc85c941c3ae84369a8d0328ae562b",
+            "size": 16117805
           },
           "manifest": {
             "nativecode": [
@@ -4888,12 +4888,12 @@
         "preferredSigner": "990aa515644a3f1528c122f2ce9ceb19f404912532394579ebedaea32c99cde9"
       },
       "versions": {
-        "ea3be9b65a61e9f0b54b78b3f609c20acbeb96f519804ab2d5ea9439a3f6569a": {
+        "01009e9b27323284cf9665bd13a5be54695010f90cd36cbc9d7e817ea62890bc": {
           "added": 1797954053000,
           "file": {
             "name": "/com.spotify.music_8.4.90.722_revanced.apk",
-            "sha256": "ea3be9b65a61e9f0b54b78b3f609c20acbeb96f519804ab2d5ea9439a3f6569a",
-            "size": 5518252
+            "sha256": "01009e9b27323284cf9665bd13a5be54695010f90cd36cbc9d7e817ea62890bc",
+            "size": 5501868
           },
           "manifest": {
             "nativecode": [
@@ -4969,12 +4969,12 @@
         "preferredSigner": "990aa515644a3f1528c122f2ce9ceb19f404912532394579ebedaea32c99cde9"
       },
       "versions": {
-        "469ebf16977803460c0c4ae40da165e3875b2db7a4f2048b35824089dac9e9c8": {
+        "1344c5f56f6b1f1aff1779b823c1dd019cf5bb9d265366930b57755b3fa0997e": {
           "added": 1797954054000,
           "file": {
             "name": "/com.ticktick.task_4.8.6_revanced.apk",
-            "sha256": "469ebf16977803460c0c4ae40da165e3875b2db7a4f2048b35824089dac9e9c8",
-            "size": 17963816
+            "sha256": "1344c5f56f6b1f1aff1779b823c1dd019cf5bb9d265366930b57755b3fa0997e",
+            "size": 17955624
           },
           "manifest": {
             "nativecode": [
@@ -5332,12 +5332,12 @@
             ]
           }
         },
-        "96e2c11663df73ac202c58c00c833d46ab1cbfcd7974d7509e471219d81b73a6": {
+        "c42cd71c972982ee3a4a37258ea8497c98fd4dbffa5e9a48bfc04a7d49bc781a": {
           "added": 1797954056000,
           "file": {
             "name": "/com.tumblr_11.4.2.14_revanced.apk",
-            "sha256": "96e2c11663df73ac202c58c00c833d46ab1cbfcd7974d7509e471219d81b73a6",
-            "size": 20817129
+            "sha256": "c42cd71c972982ee3a4a37258ea8497c98fd4dbffa5e9a48bfc04a7d49bc781a",
+            "size": 20829417
           },
           "manifest": {
             "nativecode": [
@@ -5496,12 +5496,12 @@
         "preferredSigner": "990aa515644a3f1528c122f2ce9ceb19f404912532394579ebedaea32c99cde9"
       },
       "versions": {
-        "723325e5bc3c81afa14974c884fdf138783e7ab1a8ec35ce5ac9480a7485d5e8": {
+        "e05e15d7b8b62a07ed5894bd167f459f64dc831a0d2962bbacf62c2d62608c56": {
           "added": 1797954057000,
           "file": {
             "name": "/de.gmx.mobile.android.mail_9.19.0_revanced.apk",
-            "sha256": "723325e5bc3c81afa14974c884fdf138783e7ab1a8ec35ce5ac9480a7485d5e8",
-            "size": 62696480
+            "sha256": "e05e15d7b8b62a07ed5894bd167f459f64dc831a0d2962bbacf62c2d62608c56",
+            "size": 62745691
           },
           "manifest": {
             "nativecode": [
@@ -5895,12 +5895,12 @@
         "preferredSigner": "990aa515644a3f1528c122f2ce9ceb19f404912532394579ebedaea32c99cde9"
       },
       "versions": {
-        "7f809790d96effe4be4a658070ee315d371951a82dbf728b99f0d235994ca2dd": {
+        "d1a9ad44fee6a502d8cc40b822a5d0c74ad02c98e1bd29ca04397768ae844467": {
           "added": 1794851771000,
           "file": {
             "name": "/eu.faircode.netguard_2.337_revanced.apk",
-            "sha256": "7f809790d96effe4be4a658070ee315d371951a82dbf728b99f0d235994ca2dd",
-            "size": 3522364
+            "sha256": "d1a9ad44fee6a502d8cc40b822a5d0c74ad02c98e1bd29ca04397768ae844467",
+            "size": 3518268
           },
           "manifest": {
             "nativecode": [
@@ -6133,12 +6133,12 @@
             ]
           }
         },
-        "419b59deca1f8ef6ad0ef9a0d23add64f24887e048be24ef1509d45e6ac65231": {
+        "a32bfb3a6063ce32b236703a45432a7e0470e8ba30b13d6da46d996201346571": {
           "added": 1797954060000,
           "file": {
             "name": "/free.reddit.news_10.0.70_revanced.apk",
-            "sha256": "419b59deca1f8ef6ad0ef9a0d23add64f24887e048be24ef1509d45e6ac65231",
-            "size": 15958088
+            "sha256": "a32bfb3a6063ce32b236703a45432a7e0470e8ba30b13d6da46d996201346571",
+            "size": 15966280
           },
           "manifest": {
             "nativecode": [
@@ -7396,12 +7396,12 @@
             ]
           }
         },
-        "bbef20aaf262a598bead271c8149b8d8a7bb9593a3e2cbcbc4d1959c8b836744": {
+        "77d4dc6755196a82d7ddd784ad67ecac05ba3c2b83a58d5187b15362ed9672c8": {
           "added": 1797954075000,
           "file": {
             "name": "/nl.sanomamedia.android.nu_9.24.1_revanced.apk",
-            "sha256": "bbef20aaf262a598bead271c8149b8d8a7bb9593a3e2cbcbc4d1959c8b836744",
-            "size": 37306875
+            "sha256": "77d4dc6755196a82d7ddd784ad67ecac05ba3c2b83a58d5187b15362ed9672c8",
+            "size": 37310971
           },
           "manifest": {
             "nativecode": [
@@ -7496,12 +7496,12 @@
         "preferredSigner": "990aa515644a3f1528c122f2ce9ceb19f404912532394579ebedaea32c99cde9"
       },
       "versions": {
-        "d8fbfa8d5ca406a159d205f301be659d5f04828e29ec357d3d199c2dc6b1b043": {
+        "e233fd392b75e36199bd7cf70a17557baa54941e83cbda88ebe4040d47d348df": {
           "added": 1794851784000,
           "file": {
             "name": "/o.o.joey_2.1.6.5_revanced.apk",
-            "sha256": "d8fbfa8d5ca406a159d205f301be659d5f04828e29ec357d3d199c2dc6b1b043",
-            "size": 21381926
+            "sha256": "e233fd392b75e36199bd7cf70a17557baa54941e83cbda88ebe4040d47d348df",
+            "size": 21369638
           },
           "manifest": {
             "nativecode": [
@@ -7725,12 +7725,12 @@
             ]
           }
         },
-        "1f6a5b31ccbbefc9d4a0935c2a0e72eae783961e92e4bd899e2b66676296cfa2": {
+        "171791a302668e12cc0be919bdaddff5968c02e6238ac47072239207409176db": {
           "added": 1797954078000,
           "file": {
             "name": "/pl.solidexplorer2_2.8.63_revanced.apk",
-            "sha256": "1f6a5b31ccbbefc9d4a0935c2a0e72eae783961e92e4bd899e2b66676296cfa2",
-            "size": 23185774
+            "sha256": "171791a302668e12cc0be919bdaddff5968c02e6238ac47072239207409176db",
+            "size": 23193966
           },
           "manifest": {
             "nativecode": [
